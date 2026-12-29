@@ -1,0 +1,2165 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mount View Inn — Kandy, Sri Lanka | Hillside Boutique Retreat</title>
+  <meta name="description" content="Mount View Inn — A refined hillside boutique retreat and heritage stay at No. 163/1, William Gopallawa Mawatha, Kandy, Sri Lanka." />
+
+  <!-- Google Fonts: Cormorant Garamond & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            limestone: '#F6F3EE',
+            sand: '#ECE6DC',
+            sandBorder: '#DFD7CA',
+            highland: '#14231D',
+            botanical: '#1E352C',
+            brass: '#9A7B45',
+            gold: '#C7A96B',
+            charcoal: '#1C201E',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"DM Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            luxury: '0 20px 50px -18px rgba(20, 35, 29, 0.14)',
+            soft: '0 10px 30px -12px rgba(20, 35, 29, 0.08)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-limestone: #F6F3EE;
+      --bg-sand: #ECE6DC;
+      --border-sand: #DFD7CA;
+      --color-highland: #14231D;
+      --color-botanical: #1E352C;
+      --color-brass: #9A7B45;
+      --color-gold: #C7A96B;
+      --color-charcoal: #1C201E;
+      --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      background-color: var(--bg-limestone);
+      color: var(--color-charcoal);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Editorial Micro-Label */
+    .micro-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.6875rem;
+      line-height: 1.4;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    /* Sticky Header Transitions */
+    .site-header {
+      transition: background-color 0.4s var(--ease-luxury),
+                  border-color 0.4s var(--ease-luxury),
+                  color 0.4s var(--ease-luxury),
+                  box-shadow 0.4s var(--ease-luxury);
+    }
+    .site-header.is-transparent {
+      background-color: rgba(20, 35, 29, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      color: #F6F3EE;
+      box-shadow: 0 2px 12px -4px rgba(20, 35, 29, 0.25);
+    }
+    .site-header.is-scrolled {
+      background-color: rgba(246, 243, 238, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(20, 35, 29, 0.1);
+      color: #14231D;
+      box-shadow: 0 8px 24px -12px rgba(20, 35, 29, 0.16);
+    }
+
+    /* Hero High-Contrast Gradient Scrim */
+    .hero-scrim {
+      background: linear-gradient(
+        180deg,
+        rgba(16, 32, 26, 0.72) 0%,
+        rgba(16, 32, 26, 0.48) 45%,
+        rgba(16, 32, 26, 0.88) 100%
+      );
+    }
+    .site-header.is-scrolled {
+      background-color: rgba(246, 243, 238, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-sand);
+      color: var(--color-charcoal);
+      box-shadow: 0 8px 24px -16px rgba(20, 35, 29, 0.12);
+    }
+
+    /* Nav Active & Hover */
+    .nav-link {
+      position: relative;
+      transition: opacity 0.25s ease, color 0.25s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1.5px;
+      background-color: var(--color-gold);
+      border-radius: 999px;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s var(--ease-luxury);
+    }
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.75s var(--ease-luxury), transform 0.75s var(--ease-luxury);
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+
+    /* Luxury Rounded Image Frame */
+    .img-frame {
+      position: relative;
+      overflow: hidden;
+      background-color: var(--bg-sand);
+    }
+    .img-frame img {
+      transition: transform 0.95s var(--ease-luxury);
+      will-change: transform;
+    }
+    .img-frame:hover img {
+      transform: scale(1.045);
+    }
+    .img-action-scrim {
+      background: linear-gradient(to top, rgba(20, 35, 29, 0.86) 0%, rgba(20, 35, 29, 0.28) 52%, rgba(20, 35, 29, 0) 100%);
+    }
+
+    /* Card Hover Elevation */
+    .luxury-card {
+      transition: transform 0.35s var(--ease-luxury), box-shadow 0.35s var(--ease-luxury), border-color 0.35s ease;
+    }
+    .luxury-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 44px -20px rgba(20, 35, 29, 0.16);
+      border-color: rgba(154, 123, 69, 0.45);
+    }
+
+    /* Modal & Drawer Transitions */
+    .overlay-backdrop {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.32s var(--ease-luxury);
+    }
+    .overlay-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .drawer-panel {
+      transform: translateX(100%);
+      transition: transform 0.42s var(--ease-luxury);
+    }
+    .overlay-backdrop.is-open .drawer-panel {
+      transform: translateX(0);
+    }
+    .modal-dialog-box {
+      transform: translateY(18px) scale(0.985);
+      transition: transform 0.38s var(--ease-luxury);
+    }
+    .overlay-backdrop.is-open .modal-dialog-box {
+      transform: translateY(0) scale(1);
+    }
+
+    /* Landmark Active State */
+    .landmark-card {
+      transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    }
+    .landmark-card.is-active {
+      background-color: #14231D;
+      border-color: #14231D;
+      color: #F6F3EE;
+    }
+    .landmark-card.is-active .lm-muted {
+      color: rgba(246, 243, 238, 0.72);
+    }
+    .landmark-card.is-active .lm-accent {
+      color: #C7A96B;
+    }
+
+    /* Toast & Back-to-Top */
+    .toast-bar {
+      transform: translateY(20px);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.35s var(--ease-luxury), opacity 0.35s var(--ease-luxury);
+    }
+    .toast-bar.is-visible {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .back-to-top {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.25s ease;
+    }
+    .back-to-top.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-limestone text-charcoal selection:bg-highland selection:text-limestone">
+
+  <!-- ==================== 1. STICKY NAVIGATION HEADER ==================== -->
+  <header id="siteHeader" class="site-header is-transparent fixed top-0 left-0 right-0 z-40">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 h-16 md:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <!-- Brand Wordmark -->
+      <a href="#top" class="flex items-center gap-2 sm:gap-3 group shrink-0 min-w-0" aria-label="Mount View Inn Home">
+        <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-current/25 flex items-center justify-center bg-current/10 shrink-0">
+          <i data-lucide="mountain" class="w-4 h-4"></i>
+        </span>
+        <span class="flex flex-col leading-none">
+          <span class="font-serif text-sm sm:text-base lg:text-lg tracking-[0.12em] uppercase font-medium whitespace-nowrap">Mount View Inn</span>
+          <span class="micro-label text-[8px] sm:text-[9px] mt-0.5 sm:mt-1 opacity-80 tracking-[0.2em] whitespace-nowrap">Kandy, Sri Lanka</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-8" aria-label="Primary Navigation">
+        <a href="#heritage" class="nav-link micro-label text-[11px]">Heritage</a>
+        <a href="#residences" class="nav-link micro-label text-[11px]">Suites</a>
+        <a href="#experiences" class="nav-link micro-label text-[11px]">Experiences</a>
+        <a href="#gallery" class="nav-link micro-label text-[11px]">Gallery</a>
+        <a href="#reviews" class="nav-link micro-label text-[11px]">Reviews</a>
+        <a href="#location" class="nav-link micro-label text-[11px]">Map</a>
+      </nav>
+
+      <!-- Desktop Right Controls: Currency Pill + Reserve Stay -->
+      <div class="hidden lg:flex items-center gap-4">
+        <div class="inline-flex items-center p-1 rounded-full border border-current/20 bg-current/5" role="group" aria-label="Currency Switcher">
+          <button type="button" data-currency="LKR" class="currency-btn px-3 py-1 rounded-full micro-label text-[10px] transition-all">LKR</button>
+          <button type="button" data-currency="USD" class="currency-btn px-3 py-1 rounded-full micro-label text-[10px] transition-all">USD</button>
+        </div>
+        <button type="button" data-open-drawer="default" class="micro-label text-[11px] px-5 py-2.5 rounded-xl bg-highland text-limestone border border-gold/30 hover:bg-botanical transition-colors flex items-center gap-2 shadow-soft">
+          <span>Reserve Stay</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Controls -->
+      <div class="flex lg:hidden items-center gap-2 shrink-0">
+        <div class="inline-flex items-center p-0.5 rounded-full border border-current/25 bg-current/10" role="group" aria-label="Mobile Currency Switcher">
+          <button type="button" data-currency="LKR" class="currency-btn px-2.5 py-1.5 rounded-full micro-label text-[9px] leading-none transition-all">LKR</button>
+          <button type="button" data-currency="USD" class="currency-btn px-2.5 py-1.5 rounded-full micro-label text-[9px] leading-none transition-all">USD</button>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="min-h-[40px] min-w-[40px] flex items-center justify-center rounded-xl border border-current/25 bg-current/10 focus:outline-none" aria-label="Open Menu" aria-expanded="false">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="overlay-backdrop fixed inset-0 z-50 bg-charcoal/55 backdrop-blur-xs lg:hidden" aria-hidden="true">
+    <div class="drawer-panel ml-auto w-full max-w-sm h-full bg-limestone text-charcoal rounded-l-3xl flex flex-col justify-between p-6 sm:p-7 border-l border-sandBorder shadow-luxury overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-sandBorder">
+          <div class="flex flex-col leading-none">
+            <span class="font-serif text-lg tracking-[0.14em] uppercase font-medium whitespace-nowrap">Mount View Inn</span>
+            <span class="micro-label text-[9px] mt-1 text-charcoal/60">Kandy, Sri Lanka</span>
+          </div>
+          <button type="button" id="closeMobileMenuBtn" class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-sandBorder hover:bg-sand transition-colors" aria-label="Close Menu">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+        <nav class="flex flex-col mt-6 gap-1.5">
+          <a href="#heritage" class="mobile-nav-link min-h-[44px] flex items-center font-serif text-2xl py-2 px-3 rounded-xl hover:bg-sand transition-colors">Heritage</a>
+          <a href="#residences" class="mobile-nav-link min-h-[44px] flex items-center font-serif text-2xl py-2 px-3 rounded-xl hover:bg-sand transition-colors">Suites &amp; Residences</a>
+          <a href="#experiences" class="mobile-nav-link min-h-[44px] flex items-center font-serif text-2xl py-2 px-3 rounded-xl hover:bg-sand transition-colors">Experiences</a>
+          <a href="#gallery" class="mobile-nav-link min-h-[44px] flex items-center font-serif text-2xl py-2 px-3 rounded-xl hover:bg-sand transition-colors">Gallery</a>
+          <a href="#reviews" class="mobile-nav-link min-h-[44px] flex items-center font-serif text-2xl py-2 px-3 rounded-xl hover:bg-sand transition-colors">Guest Reviews</a>
+          <a href="#location" class="mobile-nav-link min-h-[44px] flex items-center font-serif text-2xl py-2 px-3 rounded-xl hover:bg-sand transition-colors">Location &amp; Map</a>
+        </nav>
+
+        <div class="mt-6 pt-5 border-t border-sandBorder flex items-center justify-between">
+          <span class="micro-label text-[10px] text-charcoal/65">Currency</span>
+          <div class="inline-flex items-center p-1 rounded-full border border-sandBorder bg-sand/60">
+            <button type="button" data-currency="LKR" class="currency-btn px-3.5 py-1.5 rounded-full micro-label text-[10px] transition-all">LKR</button>
+            <button type="button" data-currency="USD" class="currency-btn px-3.5 py-1.5 rounded-full micro-label text-[10px] transition-all">USD</button>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 mt-6 border-t border-sandBorder space-y-4">
+        <button type="button" data-open-drawer="default" class="mobile-nav-link w-full min-h-[48px] py-3.5 rounded-xl bg-highland text-limestone micro-label text-[11px] hover:bg-botanical transition-colors">
+          Reserve Your Stay
+        </button>
+        <p class="text-xs text-charcoal/65 leading-relaxed">
+          No. 163/1, William Gopallawa Mawatha<br />
+          Kandy 20000, Sri Lanka
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. FULL-VIEWPORT HERO WITH LUXURY RADIUS ==================== -->
+  <section id="top" class="relative min-h-[100svh] w-full flex flex-col justify-end overflow-hidden bg-highland text-limestone rounded-b-3xl shadow-luxury">
+    <!-- Atmospheric Background Photo -->
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=2400&q=85"
+        onerror="this.onerror=null;this.src='https://placehold.co/2400x1400/14231D/F6F3EE?text=Mount+View+Inn+Kandy';"
+        alt="Mount View Inn hillside boutique retreat overlooking Kandy misty mountains"
+        class="w-full h-full object-cover object-center"
+      />
+      <div class="hero-scrim absolute inset-0"></div>
+    </div>
+
+    <!-- Hero Content & Floating Rounded Availability Bar -->
+    <div class="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-6 md:px-10 lg:px-14 pt-24 sm:pt-28 md:pt-32 pb-6 sm:pb-8 md:pb-12">
+      <!-- Bottom-Left Editorial Headline -->
+      <div class="max-w-2xl mb-7 sm:mb-10 md:mb-12">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-highland/70 backdrop-blur-md border border-limestone/25 mb-5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold shrink-0"></i>
+          <span class="micro-label text-[9px] sm:text-[10px] text-limestone tracking-[0.16em]">7.2876° N &middot; 80.6295° E &middot; Kandy</span>
+        </div>
+
+        <h1 class="font-serif font-light text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] leading-[1.04] tracking-[-0.015em] text-limestone drop-shadow-sm">
+          Above the Mist,<br />
+          Within the <em class="italic font-light text-gold">Heritage.</em>
+        </h1>
+
+        <p class="mt-4 sm:mt-5 text-sm md:text-base leading-relaxed text-limestone/90 max-w-xl font-light">
+          An intimate hillside boutique retreat at No. 163/1, William Gopallawa Mawatha—crafted in warm limestone and Kandyan timber, minutes from the sacred lake and royal gardens.
+        </p>
+      </div>
+
+      <!-- Sleek Floating Glass/Ivory Availability Booking Bar (rounded-2xl) -->
+      <form id="heroBookingForm" class="w-full rounded-2xl bg-limestone/95 backdrop-blur-md text-charcoal p-3 sm:p-4 border border-limestone/40 shadow-luxury grid grid-cols-2 lg:grid-cols-12 gap-2.5 sm:gap-3 items-end">
+        <div class="col-span-1 lg:col-span-3">
+          <label for="heroCheckIn" class="flex items-center gap-1.5 micro-label text-[9px] text-charcoal/70 mb-1 px-1">
+            <i data-lucide="calendar" class="w-3 h-3 text-brass shrink-0"></i>
+            <span>Check-In</span>
+          </label>
+          <input type="date" id="heroCheckIn" name="checkIn" class="w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-sand/70 border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
+        </div>
+
+        <div class="col-span-1 lg:col-span-3">
+          <label for="heroCheckOut" class="flex items-center gap-1.5 micro-label text-[9px] text-charcoal/70 mb-1 px-1">
+            <i data-lucide="calendar-check" class="w-3 h-3 text-brass shrink-0"></i>
+            <span>Check-Out</span>
+          </label>
+          <input type="date" id="heroCheckOut" name="checkOut" class="w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-sand/70 border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
+        </div>
+
+        <div class="col-span-2 sm:col-span-1 lg:col-span-3">
+          <label for="heroGuests" class="flex items-center gap-1.5 micro-label text-[9px] text-charcoal/70 mb-1 px-1">
+            <i data-lucide="users" class="w-3 h-3 text-brass shrink-0"></i>
+            <span>Guests</span>
+          </label>
+          <select id="heroGuests" name="guests" class="w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-sand/70 border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland cursor-pointer">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+          </select>
+        </div>
+
+        <div class="col-span-2 sm:col-span-1 lg:col-span-3">
+          <button type="submit" class="w-full min-h-[46px] py-3 px-5 rounded-xl bg-highland text-limestone micro-label text-[11px] hover:bg-botanical transition-colors flex items-center justify-center gap-2 shadow-soft">
+            <span>Check Availability</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== 3. HERITAGE & ARCHITECTURAL STORY ==================== -->
+  <section id="heritage" class="py-20 md:py-28 px-5 md:px-10 lg:px-14 max-w-[1440px] mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <!-- Left Editorial Narrative -->
+      <div class="lg:col-span-6 reveal">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sand border border-sandBorder micro-label text-[10px] text-brass mb-5">
+          01 &middot; Heritage &amp; Architecture
+        </span>
+        <h2 class="font-serif font-light text-4xl md:text-5xl leading-[1.08] text-charcoal">
+          A Quiet Elevation<br />
+          <em class="italic font-light text-highland">Above the Royal City.</em>
+        </h2>
+
+        <div class="mt-6 space-y-4 text-[15px] leading-[1.8] text-charcoal/75">
+          <p>
+            Set along the leafy ridge of William Gopallawa Mawatha, Mount View Inn was conceived as a calm architectural sanctuary overlooking Kandy’s emerald valleys. Natural limestone walls, handcrafted teak louvers, and deep shaded verandas invite the cool highland breeze indoors.
+          </p>
+          <p>
+            Whether arriving off the scenic hill-country railway or seeking a restorative base near the Temple of the Sacred Tooth Relic, every stay is shaped by unhurried Kandyan hospitality, single-estate Ceylon tea, and 24-hour concierge care.
+          </p>
+        </div>
+
+        <!-- 3 Rounded Stat / Highlight Cards -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="p-4 rounded-2xl bg-sand/60 border border-sandBorder">
+            <p class="micro-label text-[9px] text-brass mb-1">Address</p>
+            <p class="font-serif text-lg text-charcoal leading-snug">163/1 William Gopallawa Mw</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-sandBorder">
+            <p class="micro-label text-[9px] text-brass mb-1">Connectivity</p>
+            <p class="font-serif text-lg text-charcoal leading-snug">6 min to Kandy Rail</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-sand/60 border border-sandBorder">
+            <p class="micro-label text-[9px] text-brass mb-1">Concierge</p>
+            <p class="font-serif text-lg text-charcoal leading-snug">24/7 Butler &amp; Chauffeur</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Rounded Image with Interactive 'View & Book Stay' Overlay Button -->
+      <div class="lg:col-span-6 reveal reveal-delay-1">
+        <div class="img-frame rounded-2xl aspect-[4/5] w-full border border-sandBorder shadow-luxury group cursor-pointer" data-open-detail="heritage-main">
+          <img
+            src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85"
+            onerror="this.onerror=null;this.src='https://placehold.co/1000x1250/ECE6DC/1C201E?text=Mount+View+Inn+Terrace';"
+            alt="Mount View Inn hillside veranda overlooking Kandy valley"
+            class="w-full h-full object-cover"
+            loading="lazy"
+          />
+          <div class="img-action-scrim absolute inset-x-0 bottom-0 p-5 sm:p-6 flex flex-wrap items-end justify-between gap-4">
+            <div class="text-limestone">
+              <span class="block micro-label text-[9px] text-gold mb-1">The Main Sanctuary</span>
+              <span class="font-serif text-2xl sm:text-3xl font-light">East Veranda &amp; Highland Views</span>
+            </div>
+            <button
+              type="button"
+              data-open-detail="heritage-main"
+              class="shrink-0 micro-label text-[10px] px-5 py-3 rounded-xl bg-limestone text-highland font-medium hover:bg-gold hover:text-highland transition-colors flex items-center gap-2 shadow-soft"
+            >
+              <span>View &amp; Book Stay</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. RESIDENCES & SUITES (01–04) ==================== -->
+  <section id="residences" class="py-20 md:py-28 bg-sand/65 border-y border-sandBorder">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-14">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-sandBorder reveal">
+        <div>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-limestone border border-sandBorder micro-label text-[10px] text-brass mb-4">
+            02 &middot; Residences &amp; Suites
+          </span>
+          <h2 class="font-serif font-light text-4xl md:text-5xl leading-[1.08] text-charcoal">
+            Four Distinct <em class="italic font-light text-highland">Sanctuaries.</em>
+          </h2>
+        </div>
+        <p class="text-sm text-charcoal/70 max-w-md leading-relaxed">
+          Tap any suite photograph to explore architectural dimensions, curated amenities, live night estimator, and effortless direct booking.
+        </p>
+      </div>
+
+      <!-- Dynamic Suites Grid rendered via JS -->
+      <div id="suitesGrid" class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. CURATED EXPERIENCES & DINING ==================== -->
+  <section id="experiences" class="py-20 md:py-28 px-5 md:px-10 lg:px-14 max-w-[1440px] mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-sandBorder reveal">
+      <div>
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sand border border-sandBorder micro-label text-[10px] text-brass mb-4">
+          03 &middot; Curated Experiences
+        </span>
+        <h2 class="font-serif font-light text-4xl md:text-5xl leading-[1.08] text-charcoal">
+          Highland <em class="italic font-light text-highland">Rituals.</em>
+        </h2>
+      </div>
+      <p class="text-sm text-charcoal/70 max-w-md leading-relaxed">
+        Private estate tea tastings, candlelit Kandyan cultural dining, and chauffeur-guided heritage tours curated by our concierge.
+      </p>
+    </div>
+
+    <!-- Dynamic Experiences Grid rendered via JS -->
+    <div id="experiencesGrid" class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-7"></div>
+  </section>
+
+  <!-- ==================== 6. ARCHITECTURAL GALLERY ==================== -->
+  <section id="gallery" class="py-20 md:py-28 bg-highland text-limestone rounded-3xl mx-2 sm:mx-4 lg:mx-6 shadow-luxury">
+    <div class="max-w-[1400px] mx-auto px-5 md:px-10 lg:px-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-limestone/15 reveal">
+        <div>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-limestone/10 border border-limestone/20 micro-label text-[10px] text-gold mb-4">
+            04 &middot; Architectural Gallery
+          </span>
+          <h2 class="font-serif font-light text-4xl md:text-5xl leading-[1.08]">
+            Atmosphere &amp; <em class="italic font-light text-gold">Stillness.</em>
+          </h2>
+        </div>
+        <p class="micro-label text-[10px] text-limestone/70">Every photograph opens full details &amp; instant booking</p>
+      </div>
+
+      <!-- Dynamic 6-Image Editorial Grid rendered via JS -->
+      <div id="galleryGrid" class="mt-10 grid grid-cols-1 md:grid-cols-12 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. GUEST REVIEWS ==================== -->
+  <section id="reviews" class="py-20 md:py-28 px-5 md:px-10 lg:px-14 max-w-[1440px] mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-sandBorder reveal">
+      <div>
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sand border border-sandBorder micro-label text-[10px] text-brass mb-4">
+          05 &middot; Guest Impressions
+        </span>
+        <h2 class="font-serif font-light text-4xl md:text-5xl leading-[1.08] text-charcoal">
+          Words from Our <em class="italic font-light text-highland">Guests.</em>
+        </h2>
+      </div>
+      <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sand/70 border border-sandBorder text-xs font-medium text-highland">
+        <i data-lucide="star" class="w-4 h-4 fill-brass text-brass"></i>
+        <span>4.9 / 5.0 Average Rating &middot; Verified Stays</span>
+      </div>
+    </div>
+
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-7 flex flex-col justify-between reveal">
+        <div>
+          <div class="flex items-center gap-1 text-brass mb-4">
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+          </div>
+          <p class="font-serif text-xl leading-relaxed text-charcoal">
+            “Waking up to the mist rolling over Kandy from the Highland Veranda Suite was unforgettable. Warm, quiet, and effortlessly refined.”
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between text-xs text-charcoal/65">
+          <span class="font-medium text-charcoal">Elena &amp; Marcus V.</span>
+          <span>Zurich &middot; Highland Veranda</span>
+        </div>
+      </article>
+
+      <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-7 flex flex-col justify-between reveal reveal-delay-1">
+        <div>
+          <div class="flex items-center gap-1 text-brass mb-4">
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+          </div>
+          <p class="font-serif text-xl leading-relaxed text-charcoal">
+            “Our butler arranged a private chauffeur to Peradeniya and the Temple of the Tooth. The Kandyan heritage dinner by candlelight was the highlight of Sri Lanka.”
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between text-xs text-charcoal/65">
+          <span class="font-medium text-charcoal">Aarav &amp; Priya S.</span>
+          <span>London &middot; Misty Valley Pavilion</span>
+        </div>
+      </article>
+
+      <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-7 flex flex-col justify-between reveal reveal-delay-2">
+        <div>
+          <div class="flex items-center gap-1 text-brass mb-4">
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
+          </div>
+          <p class="font-serif text-xl leading-relaxed text-charcoal">
+            “Immaculate architecture, peaceful location just minutes from the railway station, and the best single-estate silver tips tea we tasted anywhere.”
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between text-xs text-charcoal/65">
+          <span class="font-medium text-charcoal">Claire &amp; Thomas D.</span>
+          <span>Melbourne &middot; Royal Penthouse</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== 8. REAL CUSTOMER-FRIENDLY GOOGLE MAPS LANDMARK EXPLORER ==================== -->
+  <section id="location" class="py-20 md:py-28 bg-sand/65 border-t border-sandBorder">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 lg:px-14">
+      <!-- Header & Map Controls -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-sandBorder reveal">
+        <div>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-limestone border border-sandBorder micro-label text-[10px] text-brass mb-4">
+            06 &middot; Location &amp; Landmark Explorer
+          </span>
+          <h2 class="font-serif font-light text-4xl md:text-5xl leading-[1.08] text-charcoal">
+            Poised Between <em class="italic font-light text-highland">Sanctuary &amp; City.</em>
+          </h2>
+          <p class="mt-2.5 text-sm text-charcoal/70">
+            No. 163/1, William Gopallawa Mawatha, Kandy 20000, Sri Lanka &nbsp;&middot;&nbsp; 7.2876° N, 80.6295° E
+          </p>
+        </div>
+
+        <!-- Street vs Satellite Toggle Pill + Action Buttons -->
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="inline-flex p-1 rounded-full bg-limestone border border-sandBorder" role="group" aria-label="Map View Mode">
+            <button type="button" id="mapModeStreet" data-map-mode="m" class="map-mode-btn micro-label text-[10px] px-4 py-2 rounded-full bg-highland text-limestone transition-colors">
+              Street Map
+            </button>
+            <button type="button" id="mapModeSatellite" data-map-mode="k" class="map-mode-btn micro-label text-[10px] px-4 py-2 rounded-full text-charcoal hover:bg-sand transition-colors">
+              Satellite
+            </button>
+          </div>
+          <button type="button" id="copyAddressBtn" class="micro-label text-[10px] px-4 py-2.5 rounded-xl bg-limestone border border-sandBorder text-charcoal hover:bg-highland hover:text-limestone transition-colors flex items-center gap-1.5">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span>Copy Address</span>
+          </button>
+          <a
+            id="openGoogleMapsBtn"
+            href="https://www.google.com/maps/search/?api=1&query=Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="micro-label text-[10px] px-4 py-2.5 rounded-xl bg-limestone border border-sandBorder text-charcoal hover:bg-highland hover:text-limestone transition-colors flex items-center gap-1.5"
+          >
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span>Open in Google Maps</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Map + 6 Clickable Landmark Cards -->
+      <div class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+        <!-- Left: 6 Clickable Landmark Cards (5 Cols) -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-4 reveal">
+          <div id="landmarkList" class="space-y-2.5">
+            <!-- Populated via JS -->
+          </div>
+
+          <!-- Active Landmark Action Card -->
+          <div class="p-5 rounded-2xl bg-limestone border border-sandBorder space-y-3.5 shadow-soft">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span id="activeLandmarkSummary" class="font-medium text-charcoal">Mount View Inn · Property (0 min)</span>
+              <a
+                id="externalDirectionsLink"
+                href="https://www.google.com/maps/dir/?api=1&destination=Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="micro-label text-[10px] text-brass hover:text-highland transition-colors flex items-center gap-1"
+              >
+                <span>Get Directions</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+            <button
+              type="button"
+              id="arrangeTransferBtn"
+              class="w-full py-3.5 px-5 rounded-xl bg-highland text-limestone micro-label text-[10px] hover:bg-botanical transition-colors flex items-center justify-center gap-2"
+            >
+              <i data-lucide="car" class="w-4 h-4 text-gold"></i>
+              <span>Arrange Airport / Chauffeur Transfer</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Live Rounded Google Maps Container (7 Cols) -->
+        <div class="lg:col-span-7 flex flex-col reveal reveal-delay-1">
+          <div class="flex-1 h-[280px] sm:h-[360px] lg:h-[480px] rounded-2xl overflow-hidden border border-sandBorder bg-limestone shadow-luxury relative">
+            <iframe
+              id="googleMapFrame"
+              title="Mount View Inn Kandy Live Google Map"
+              src="https://maps.google.com/maps?q=Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka&t=m&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="mt-3 px-1 flex flex-wrap justify-between items-center gap-2 text-xs text-charcoal/65">
+            <span id="mapStatusCaption">Showing: Mount View Inn (No. 163/1, William Gopallawa Mawatha)</span>
+            <span class="micro-label text-[9px] text-brass">Live Interactive Google Maps</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. ROUNDED BOTANICAL FOOTER ==================== -->
+  <footer class="bg-highland text-limestone rounded-t-2xl md:rounded-t-3xl mt-10 pt-16 pb-10 px-5 md:px-10 lg:px-14">
+    <div class="max-w-[1440px] mx-auto">
+      <!-- Inner Rounded Concierge Banner Card -->
+      <div class="rounded-2xl bg-botanical/80 border border-limestone/12 p-6 sm:p-8 md:p-10 mb-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7">
+          <p class="micro-label text-[10px] text-gold mb-2">Direct Concierge &amp; Private Offers</p>
+          <h3 class="font-serif text-3xl sm:text-4xl font-light text-limestone leading-tight">
+            Plan Your Highland Escape with Our Concierge.
+          </h3>
+          <p class="mt-2.5 text-sm text-limestone/70 max-w-xl">
+            Receive seasonal estate offers, train-transfer assistance, or direct suite availability straight to your inbox.
+          </p>
+        </div>
+        <div class="lg:col-span-5">
+          <form id="footerInquiryForm" class="flex flex-col sm:flex-row gap-3">
+            <input
+              type="email"
+              id="footerEmailInput"
+              placeholder="Enter your email address"
+              required
+              class="flex-1 px-4 py-3.5 rounded-xl bg-highland/80 border border-limestone/20 text-sm text-limestone placeholder:text-limestone/45 focus:outline-none focus:border-gold"
+            />
+            <button type="submit" class="px-6 py-3.5 rounded-xl bg-gold text-highland micro-label text-[10px] font-semibold hover:bg-limestone transition-colors shrink-0">
+              Connect
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Multi-Column Footer Navigation -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-limestone/15">
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl border border-gold/35 flex items-center justify-center bg-limestone/5">
+              <i data-lucide="mountain" class="w-4 h-4 text-gold"></i>
+            </span>
+            <div class="flex flex-col leading-none">
+              <span class="font-serif text-xl tracking-[0.16em] uppercase font-light">Mount View Inn</span>
+              <span class="micro-label text-[9px] mt-1 text-gold tracking-[0.24em]">Kandy, Sri Lanka</span>
+            </div>
+          </div>
+          <p class="text-sm text-limestone/65 leading-relaxed max-w-xs">
+            An intimate hillside boutique retreat and heritage stay overlooking the misty valleys of Kandy.
+          </p>
+          <!-- Social Icon Buttons (rounded-full) -->
+          <div class="flex items-center gap-2.5 pt-2">
+            <a href="#top" aria-label="Instagram" class="w-9 h-9 rounded-full border border-limestone/20 flex items-center justify-center text-limestone/80 hover:bg-gold hover:text-highland hover:border-gold transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="#top" aria-label="Facebook" class="w-9 h-9 rounded-full border border-limestone/20 flex items-center justify-center text-limestone/80 hover:bg-gold hover:text-highland hover:border-gold transition-colors">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:reservations@mountviewinnkandy.com" aria-label="Email" class="w-9 h-9 rounded-full border border-limestone/20 flex items-center justify-center text-limestone/80 hover:bg-gold hover:text-highland hover:border-gold transition-colors">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 space-y-3">
+          <p class="micro-label text-[10px] text-gold">Explore</p>
+          <ul class="space-y-2.5 text-sm text-limestone/75">
+            <li><a href="#heritage" class="hover:text-gold transition-colors">Heritage</a></li>
+            <li><a href="#residences" class="hover:text-gold transition-colors">Suites &amp; Residences</a></li>
+            <li><a href="#experiences" class="hover:text-gold transition-colors">Experiences</a></li>
+            <li><a href="#gallery" class="hover:text-gold transition-colors">Gallery</a></li>
+            <li><a href="#location" class="hover:text-gold transition-colors">Location &amp; Map</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3">
+          <p class="micro-label text-[10px] text-gold">Address &amp; Concierge</p>
+          <p class="text-sm text-limestone/75 leading-relaxed">
+            No. 163/1, William Gopallawa Mawatha,<br />
+            Kandy 20000, Sri Lanka
+          </p>
+          <div class="text-sm text-limestone/75 space-y-1">
+            <p><a href="tel:+94812234567" class="hover:text-gold transition-colors">+94 81 223 4567</a></p>
+            <p><a href="mailto:reservations@mountviewinnkandy.com" class="hover:text-gold transition-colors">reservations@mountviewinnkandy.com</a></p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3 space-y-4">
+          <p class="micro-label text-[10px] text-gold">Stay Timings</p>
+          <div class="grid grid-cols-2 gap-3 text-sm text-limestone/80">
+            <div class="p-3 rounded-xl bg-limestone/5 border border-limestone/10">
+              <span class="block micro-label text-[9px] text-limestone/50 mb-0.5">Check-In</span>
+              <span>12:00 PM</span>
+            </div>
+            <div class="p-3 rounded-xl bg-limestone/5 border border-limestone/10">
+              <span class="block micro-label text-[9px] text-limestone/50 mb-0.5">Check-Out</span>
+              <span>11:00 AM</span>
+            </div>
+          </div>
+          <button type="button" data-open-drawer="default" class="w-full py-3 rounded-xl border border-gold/45 text-limestone micro-label text-[10px] hover:bg-gold hover:text-highland transition-colors">
+            Reserve Your Stay
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-limestone/50">
+        <p>&copy; <span id="currentYear">2026</span> Mount View Inn, Kandy. All rights reserved.</p>
+        <p class="micro-label text-[9px] tracking-[0.2em]">7.2876° N, 80.6295° E</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 10. TWO-COLUMN RICH IMAGE & DETAIL POPUP MODAL ==================== -->
+  <div id="detailModal" class="overlay-backdrop fixed inset-0 z-50 bg-charcoal/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-6" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-dialog-box relative w-[94vw] max-w-5xl max-h-[92dvh] bg-limestone text-charcoal rounded-3xl border border-sandBorder overflow-y-auto grid grid-cols-1 lg:grid-cols-12 shadow-luxury">
+      <!-- Always-Accessible Mobile Floating Close Button -->
+      <button type="button" id="closeDetailModalMobileBtn" class="lg:hidden fixed sm:absolute top-5 right-5 z-20 w-10 h-10 rounded-full bg-highland/90 text-limestone border border-limestone/25 flex items-center justify-center shadow-luxury" aria-label="Close modal">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <!-- Left Column: Full Rounded Photograph, Badges, Caption, Prev/Next -->
+      <div class="lg:col-span-6 bg-highland text-limestone p-4 sm:p-5 flex flex-col justify-between gap-4">
+        <div class="relative flex-1 rounded-2xl overflow-hidden min-h-[240px] sm:min-h-[280px] lg:min-h-[460px]">
+          <img id="detailImg" src="" alt="" class="w-full h-full object-cover min-h-[240px]" />
+        <div class="flex items-center justify-between gap-4 px-1">
+          <p id="detailCaption" class="text-xs text-limestone/75 leading-relaxed"></p>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" id="detailPrevBtn" class="w-9 h-9 rounded-full border border-limestone/25 flex items-center justify-center hover:bg-limestone hover:text-highland transition-colors" aria-label="Previous item">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <button type="button" id="detailNextBtn" class="w-9 h-9 rounded-full border border-limestone/25 flex items-center justify-center hover:bg-limestone hover:text-highland transition-colors" aria-label="Next item">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Specs, Amenities, Live Estimator & Reserve Now -->
+      <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-start justify-between gap-4 pb-5 border-b border-sandBorder">
+            <div>
+              <p id="detailSubtitle" class="micro-label text-[10px] text-brass mb-1"></p>
+              <h3 id="detailModalTitle" class="font-serif text-3xl sm:text-4xl font-light text-charcoal leading-tight"></h3>
+            </div>
+            <button type="button" id="closeDetailModalBtn" class="p-2.5 rounded-xl border border-sandBorder hover:bg-sand transition-colors shrink-0" aria-label="Close modal">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <p id="detailDescription" class="mt-4 text-sm leading-relaxed text-charcoal/75"></p>
+
+          <!-- Specs Grid (rounded-xl) -->
+          <div id="detailSpecsGrid" class="mt-5 grid grid-cols-2 gap-2.5"></div>
+
+          <!-- Amenities Checklist -->
+          <div class="mt-5">
+            <p class="micro-label text-[10px] text-brass mb-2.5">Included &amp; Curated Amenities</p>
+            <ul id="detailAmenitiesList" class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs text-charcoal/80"></ul>
+          </div>
+        </div>
+
+        <!-- Live Mini Estimator + Reserve Now CTA -->
+        <div class="mt-6 pt-5 border-t border-sandBorder space-y-3.5">
+          <div class="p-4 rounded-2xl bg-sand/70 border border-sandBorder">
+            <div class="flex items-center justify-between gap-4 mb-3">
+              <span class="micro-label text-[9px] text-charcoal/65">Live Rate Estimator</span>
+              <span id="detailUnitPrice" class="text-xs font-semibold text-highland"></span>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label id="detailQtyLabel" for="detailQtyInput" class="block micro-label text-[9px] text-charcoal/60 mb-1">Nights</label>
+                <select id="detailQtyInput" class="w-full px-3 py-2.5 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-xs text-charcoal focus:outline-none focus:border-highland">
+                  <option value="1">1</option>
+                  <option value="2" selected>2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="7">7</option>
+                </select>
+              </div>
+              <div>
+                <label for="detailGuestsInput" class="block micro-label text-[9px] text-charcoal/60 mb-1">Guests</label>
+                <select id="detailGuestsInput" class="w-full px-3 py-2.5 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-xs text-charcoal focus:outline-none focus:border-highland">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="mt-3 pt-3 border-t border-sandBorder flex items-baseline justify-between">
+              <span class="micro-label text-[10px] text-charcoal/70">Estimated Total</span>
+              <span id="detailEstimatedTotal" class="font-serif text-2xl text-highland"></span>
+            </div>
+          </div>
+
+          <button type="button" id="detailReserveBtn" class="w-full py-3.5 rounded-xl bg-highland text-limestone micro-label text-[11px] hover:bg-botanical transition-colors flex items-center justify-center gap-2">
+            <span>Reserve Now</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 11. SLIDE-OVER CONCIERGE RESERVATION DRAWER ==================== -->
+  <div id="reservationDrawer" class="overlay-backdrop fixed inset-0 z-50 bg-charcoal/60 backdrop-blur-xs flex justify-end items-end md:items-stretch" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resDrawerTitle">
+    <div class="drawer-panel w-full max-w-xl h-[94dvh] md:h-full bg-limestone text-charcoal rounded-t-3xl md:rounded-t-none md:rounded-l-3xl overflow-y-auto flex flex-col justify-between p-5 sm:p-8 border-t md:border-t-0 md:border-l border-sandBorder shadow-luxury">
+      <div>
+        <!-- Drawer Header -->
+        <div class="flex items-start justify-between pb-5 border-b border-sandBorder">
+          <div>
+            <p class="micro-label text-[10px] text-brass mb-1">Mount View Inn Concierge</p>
+            <h2 id="resDrawerTitle" class="font-serif text-3xl font-light text-charcoal">Reservation Inquiry</h2>
+          </div>
+          <button type="button" id="closeDrawerBtn" class="p-2.5 rounded-xl border border-sandBorder hover:bg-sand transition-colors" aria-label="Close drawer">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Reservation Form -->
+        <form id="reservationForm" class="mt-6 space-y-5" novalidate>
+          <div>
+            <label for="resItemSelect" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Selected Suite or Experience</label>
+            <select id="resItemSelect" class="w-full px-4 py-3 rounded-xl bg-sand/60 border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland"></select>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="resCheckIn" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Check-In</label>
+              <input type="date" id="resCheckIn" class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
+            </div>
+            <div>
+              <label for="resCheckOut" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Check-Out</label>
+              <input type="date" id="resCheckOut" class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="resGuests" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Guests</label>
+              <select id="resGuests" class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+              </select>
+            </div>
+            <div>
+              <label for="resBreakfast" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Breakfast Preference</label>
+              <select id="resBreakfast" class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland">
+                <option value="Kandyan Heritage">Kandyan Heritage</option>
+                <option value="Continental">Continental</option>
+                <option value="Both">Mix of Both</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Concierge Add-Ons (rounded-xl checkboxes) -->
+          <div class="pt-4 border-t border-sandBorder">
+            <p class="micro-label text-[10px] text-brass mb-3">Optional Concierge Add-Ons</p>
+            <div id="addonsContainer" class="space-y-2.5"></div>
+          </div>
+
+          <!-- Guest Contact Details -->
+          <div class="pt-4 border-t border-sandBorder space-y-4">
+            <p class="micro-label text-[10px] text-brass">Guest Details</p>
+            <div>
+              <label for="resName" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Full Name *</label>
+              <input type="text" id="resName" placeholder="e.g. Nimal Jayasinghe" class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="resEmail" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Email *</label>
+                <input type="email" id="resEmail" placeholder="name@example.com" class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
+              </div>
+              <div>
+                <label for="resPhone" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Phone / WhatsApp *</label>
+                <input type="tel" id="resPhone" placeholder="+94 77 000 0000" class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
+              </div>
+            </div>
+            <div>
+              <label for="resNotes" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Special Requests</label>
+              <textarea id="resNotes" rows="2" placeholder="Flight number, train arrival time, or dietary notes..." class="w-full px-4 py-3 rounded-xl bg-limestone border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland resize-none"></textarea>
+            </div>
+          </div>
+
+          <!-- Validation Message -->
+          <div id="resErrorBox" class="hidden px-4 py-3 rounded-xl border border-red-800/30 bg-red-950/5 text-red-900 text-xs"></div>
+
+          <!-- Itemized Price Ledger -->
+          <div class="p-5 rounded-2xl bg-sand/75 border border-sandBorder space-y-2 text-xs">
+            <div class="flex justify-between text-charcoal/75">
+              <span id="sumBaseLabel">Base Rate</span>
+              <span id="sumBaseVal">—</span>
+            </div>
+            <div class="flex justify-between text-charcoal/75">
+              <span>Concierge Add-Ons</span>
+              <span id="sumAddonsVal">—</span>
+            </div>
+            <div class="flex justify-between text-charcoal/75">
+              <span>Service &amp; Heritage Levy (10%)</span>
+              <span id="sumTaxVal">—</span>
+            </div>
+            <div class="pt-3 mt-2 border-t border-sandBorder flex justify-between items-baseline">
+              <span class="micro-label text-[10px] text-charcoal">Grand Total</span>
+              <span id="sumTotalVal" class="font-serif text-2xl text-highland">—</span>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl bg-highland text-limestone micro-label text-[11px] hover:bg-botanical transition-colors shadow-soft">
+            Confirm Reservation Inquiry
+          </button>
+        </form>
+
+        <!-- Instant Confirmation View (rounded-2xl summary card) -->
+        <div id="resConfirmation" class="hidden mt-8 space-y-5">
+          <div class="p-6 rounded-2xl bg-sand/75 border border-sandBorder space-y-4">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-highland text-limestone micro-label text-[9px]">
+              <i data-lucide="check" class="w-3 h-3 text-gold"></i>
+              <span>Reservation Confirmed</span>
+            </span>
+            <h3 class="font-serif text-3xl font-light text-charcoal">We Look Forward to Welcoming You.</h3>
+            <p class="text-sm text-charcoal/75 leading-relaxed">
+              Thank you, <span id="confName" class="font-medium text-charcoal"></span>. Your concierge inquiry for <span id="confItem" class="font-medium text-charcoal"></span> has been registered.
+            </p>
+            <div class="pt-4 border-t border-sandBorder space-y-2 text-xs text-charcoal/75">
+              <div class="flex justify-between">
+                <span>Reference Code</span>
+                <span id="confId" class="font-mono font-semibold text-charcoal">MVI-2026-0000</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Dates</span>
+                <span id="confDates">—</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Grand Total</span>
+                <span id="confTotal" class="font-semibold text-highland">—</span>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button type="button" id="copyConfBtn" class="py-3.5 rounded-xl bg-highland text-limestone micro-label text-[10px] hover:bg-botanical transition-colors">
+              Copy Confirmation
+            </button>
+            <button type="button" id="doneConfBtn" class="py-3.5 rounded-xl border border-sandBorder micro-label text-[10px] hover:bg-sand transition-colors">
+              Return to Site
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <p class="mt-8 pt-4 border-t border-sandBorder text-[11px] text-charcoal/55">
+        No immediate card charge. Direct settlement upon arrival or confirmed bank transfer.
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING BACK TO TOP & TOAST ==================== -->
+  <button
+    type="button"
+    id="backToTopBtn"
+    aria-label="Back to top"
+    class="back-to-top fixed bottom-5 right-5 z-40 w-11 h-11 rounded-full bg-highland text-limestone border border-gold/40 shadow-luxury flex items-center justify-center hover:bg-botanical"
+  >
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+  </button>
+
+  <div id="toastBar" class="toast-bar fixed bottom-20 right-5 z-50 max-w-[calc(100vw-2.5rem)] sm:max-w-sm rounded-xl bg-highland text-limestone px-5 py-3.5 border border-gold/45 shadow-luxury flex items-center gap-2.5">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold shrink-0"></i>
+    <p id="toastMessage" class="text-xs leading-relaxed tracking-wide"></p>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ---------------------------------------------------------
+         A. DATA CATALOG (SUITES, EXPERIENCES, GALLERY, LANDMARKS)
+      --------------------------------------------------------- */
+      const CATALOG = {
+        'heritage-main': {
+          id: 'heritage-main',
+          linkedBookId: 'suite-01',
+          category: 'Heritage Sanctuary',
+          index: '00',
+          title: 'Mount View Inn — East Veranda',
+          subtitle: 'No. 163/1, William Gopallawa Mawatha, Kandy',
+          pricingType: 'night',
+          priceLKR: 28500,
+          priceUSD: 95,
+          image: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85',
+          caption: 'Morning light across the elevated East Veranda and misty Kandy foothills.',
+          description: 'Our signature hillside residence blends timeless Kandyan timber craft with warm limestone minimalism. Guests enjoy direct access to the East Veranda for sunrise Ceylon tea and panoramic valley views.',
+          specs: [
+            { label: 'Elevation', value: '510m Above Sea' },
+            { label: 'Kandy Rail', value: '6 min (2.1 km)' },
+            { label: 'Service', value: '24/7 Butler' },
+            { label: 'Dining', value: 'Kandyan & Western' }
+          ],
+          amenities: [
+            'Private Hillside Veranda',
+            'Single-Estate Ceylon Tea Service',
+            'Complimentary Kandyan Breakfast',
+            'High-Speed Fibre Wi-Fi',
+            'Private On-Site Parking',
+            'Chauffeur & Train Transfers'
+          ]
+        },
+
+        'suite-01': {
+          id: 'suite-01',
+          linkedBookId: 'suite-01',
+          category: 'Suite 01',
+          index: '01',
+          title: 'Highland Veranda Suite',
+          subtitle: 'Upper Level · Private Teak Veranda',
+          pricingType: 'night',
+          priceLKR: 28500,
+          priceUSD: 95,
+          image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=85',
+          caption: 'Highland Veranda Suite with handcrafted teak furniture and misty valley views.',
+          description: 'Positioned on the upper ridge, this sunlit suite pairs crisp organic cotton linens with warm teak accents and a private veranda overlooking Kandy’s misty canopy.',
+          specs: [
+            { label: 'Size', value: '420 sq ft / 39 m²' },
+            { label: 'Capacity', value: '2 Guests' },
+            { label: 'Bedding', value: '1 King Canopy Bed' },
+            { label: 'View', value: 'Valley & Mist View' }
+          ],
+          amenities: [
+            'Private Timber Veranda',
+            'Rain Shower & Botanical Bath',
+            'Kandyan Breakfast Included',
+            'Artisanal Ceylon Tea Bar',
+            'Silent Air Conditioning',
+            'High-Speed Fibre Wi-Fi'
+          ]
+        },
+
+        'suite-02': {
+          id: 'suite-02',
+          linkedBookId: 'suite-02',
+          category: 'Suite 02',
+          index: '02',
+          title: 'Colonial Heritage Room',
+          subtitle: 'Ground Sanctuary · Botanical Garden Patio',
+          pricingType: 'night',
+          priceLKR: 24500,
+          priceUSD: 82,
+          image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1600&q=85',
+          caption: 'Quiet colonial heritage room opening onto tropical hillside flora.',
+          description: 'A cool, grounded retreat inspired by Ceylon planter estates, opening onto a secluded botanical patio with stone pathways, frangipani trees, and tranquil morning birdsong.',
+          specs: [
+            { label: 'Size', value: '380 sq ft / 35 m²' },
+            { label: 'Capacity', value: '2 Guests' },
+            { label: 'Bedding', value: '1 Queen Teak Bed' },
+            { label: 'View', value: 'Botanical Courtyard' }
+          ],
+          amenities: [
+            'Private Garden Patio',
+            'Stone Rain Shower',
+            'Kandyan Breakfast Included',
+            'Organic Linen Bedding',
+            'In-Room Dining Service',
+            'High-Speed Fibre Wi-Fi'
+          ]
+        },
+
+        'suite-03': {
+          id: 'suite-03',
+          linkedBookId: 'suite-03',
+          category: 'Suite 03',
+          index: '03',
+          title: 'Misty Valley Pavilion',
+          subtitle: 'Corner Elevation · 180° Mountain Panorama',
+          pricingType: 'night',
+          priceLKR: 34500,
+          priceUSD: 115,
+          image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=85',
+          caption: 'Corner pavilion framed toward the dramatic Hanthana mountain range.',
+          description: 'Designed around floor-to-ceiling glass doors that frame the Hanthana peaks, offering a dedicated writing desk, deep lounge daybed, and effortless serenity.',
+          specs: [
+            { label: 'Size', value: '490 sq ft / 45 m²' },
+            { label: 'Capacity', value: '2–3 Guests' },
+            { label: 'Bedding', value: '1 King + Daybed' },
+            { label: 'View', value: '180° Mountain View' }
+          ],
+          amenities: [
+            '180° Wrap-Around Terrace',
+            'Espresso & Highland Tea Station',
+            'Kandyan Breakfast Included',
+            'Dedicated Writing Desk',
+            'Evening Turndown Service',
+            'High-Speed Fibre Wi-Fi'
+          ]
+        },
+
+        'suite-04': {
+          id: 'suite-04',
+          linkedBookId: 'suite-04',
+          category: 'Suite 04',
+          index: '04',
+          title: 'Royal Kandyan Penthouse',
+          subtitle: 'Top Floor · Private Lounge & Roof Terrace',
+          pricingType: 'night',
+          priceLKR: 46500,
+          priceUSD: 155,
+          image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1600&q=85',
+          caption: 'Royal Kandyan Penthouse with expansive living space and 360° ridge views.',
+          description: 'Our flagship residence occupying the highest vantage point of Mount View Inn, featuring two plush sleeping zones, a private dining terrace, and dedicated butler service.',
+          specs: [
+            { label: 'Size', value: '740 sq ft / 69 m²' },
+            { label: 'Capacity', value: '4–5 Guests' },
+            { label: 'Bedding', value: '2 King Beds' },
+            { label: 'View', value: '360° Highland Ridge' }
+          ],
+          amenities: [
+            'Private Panoramic Roof Terrace',
+            'Dedicated Butler Service',
+            'Private In-Suite Dining Table',
+            'Kandyan Breakfast Included',
+            'Complimentary Kandy Rail Transfer',
+            'High-Speed Fibre Wi-Fi'
+          ]
+        },
+
+        'exp-01': {
+          id: 'exp-01',
+          linkedBookId: 'exp-01',
+          category: 'Curated Experience',
+          index: '01',
+          title: 'Ceylon Tea Estate Tasting',
+          subtitle: 'Guided Sensory Flight · 2.5 Hours',
+          pricingType: 'person',
+          priceLKR: 8500,
+          priceUSD: 28,
+          image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1400&q=85',
+          caption: 'Single-estate silver tips, highland oolong, and artisanal Kandyan sweetmeats.',
+          description: 'Hosted on our misty terrace by a local tea sommelier, explore five rare central-highland harvests paired with traditional jaggery and coconut delicacies.',
+          specs: [
+            { label: 'Duration', value: '2.5 Hours' },
+            { label: 'Group Size', value: '1–6 Guests' },
+            { label: 'Setting', value: 'East Veranda' },
+            { label: 'Includes', value: '5 Estate Flights' }
+          ],
+          amenities: [
+            'Private Tea Sommelier',
+            '5 Single-Estate Ceylon Brews',
+            'Artisanal Kandyan Sweetmeats',
+            'Take-Home Silver Tips Tin'
+          ]
+        },
+
+        'exp-02': {
+          id: 'exp-02',
+          linkedBookId: 'exp-02',
+          category: 'Heritage Dining',
+          index: '02',
+          title: 'Private Kandyan Cultural Dinner',
+          subtitle: 'Private 5-Course Dinner · Brass Lamp Setting',
+          pricingType: 'person',
+          priceLKR: 11500,
+          priceUSD: 38,
+          image: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=85',
+          caption: 'Heirloom Kandyan recipes served by candlelight under the highland stars.',
+          description: 'An intimate evening featuring clay-pot curries, heirloom red rice, wood-fired hoppers, and spiced buffalo curd with kithul treacle prepared fresh by our house chef.',
+          specs: [
+            { label: 'Duration', value: 'Evening Service' },
+            { label: 'Group Size', value: '2–6 Guests' },
+            { label: 'Courses', value: '5-Course Tasting' },
+            { label: 'Dietary', value: 'Vegan / GF Ready' }
+          ],
+          amenities: [
+            'Private Candlelit Terrace Table',
+            '5-Course Heirloom Menu',
+            'Fresh King Coconut Welcome',
+            'Dedicated Table Steward'
+          ]
+        },
+
+        'exp-03': {
+          id: 'exp-03',
+          linkedBookId: 'exp-03',
+          category: 'Cultural Circuit',
+          index: '03',
+          title: 'Temple & Botanical Chauffeur Tour',
+          subtitle: 'Half-Day Private Car & Heritage Guide',
+          pricingType: 'person',
+          priceLKR: 14500,
+          priceUSD: 48,
+          image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=85',
+          caption: 'Private chauffeur-guided tour of Kandy’s sacred temple, lake, and royal gardens.',
+          description: 'Experience the evening Thevava ceremony at Sri Dalada Maligawa, stroll the Royal Botanical Gardens at Peradeniya, and pause at Kandy Lake with a private vehicle.',
+          specs: [
+            { label: 'Duration', value: '4.5 Hours' },
+            { label: 'Transport', value: 'Private Luxury AC' },
+            { label: 'Stops', value: '4 Iconic Sites' },
+            { label: 'Departure', value: 'Flexible Timing' }
+          ],
+          amenities: [
+            'Private Chauffeur-Driven Vehicle',
+            'Temple Offering Flowers Included',
+            'Chilled Towels & Mineral Water',
+            'Door-to-Door Concierge Return'
+          ]
+        }
+      };
+
+      const SUITE_IDS = ['suite-01', 'suite-02', 'suite-03', 'suite-04'];
+      const EXPERIENCE_IDS = ['exp-01', 'exp-02', 'exp-03'];
+
+      const GALLERY_ITEMS = [
+        {
+          id: 'gal-01',
+          linkedId: 'suite-01',
+          span: 'md:col-span-8',
+          aspect: 'aspect-[16/10]',
+          title: 'Highland Veranda Suite',
+          label: '01 · Suites',
+          image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=85'
+        },
+        {
+          id: 'gal-02',
+          linkedId: 'heritage-main',
+          span: 'md:col-span-4',
+          aspect: 'aspect-[4/5] md:aspect-auto md:h-full',
+          title: 'Misty Highland Terrace',
+          label: '02 · Veranda',
+          image: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=85'
+        },
+        {
+          id: 'gal-03',
+          linkedId: 'exp-02',
+          span: 'md:col-span-4',
+          aspect: 'aspect-[4/3]',
+          title: 'Candlelit Cultural Dinner',
+          label: '03 · Gastronomy',
+          image: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85'
+        },
+        {
+          id: 'gal-04',
+          linkedId: 'suite-02',
+          span: 'md:col-span-4',
+          aspect: 'aspect-[4/3]',
+          title: 'Colonial Courtyard Lounge',
+          label: '04 · Courtyard',
+          image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1200&q=85'
+        },
+        {
+          id: 'gal-05',
+          linkedId: 'suite-04',
+          span: 'md:col-span-4',
+          aspect: 'aspect-[4/3]',
+          title: 'Royal Penthouse Architecture',
+          label: '05 · Penthouse',
+          image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=85'
+        },
+        {
+          id: 'gal-06',
+          linkedId: 'exp-01',
+          span: 'md:col-span-12',
+          aspect: 'aspect-[21/8]',
+          title: 'Ceylon Tea Veranda at Dawn',
+          label: '06 · Tea Rituals',
+          image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=85'
+        }
+      ];
+
+      const CONCIERGE_ADDONS = [
+        { id: 'addon-transfer', name: 'CMB Airport Chauffeur Transfer', priceLKR: 24000, priceUSD: 80 },
+        { id: 'addon-dinner', name: 'Candlelit Kandyan Dinner (For 2)', priceLKR: 18500, priceUSD: 62 },
+        { id: 'addon-temple', name: 'Guided Temple Tour & Offerings', priceLKR: 12000, priceUSD: 40 }
+      ];
+
+      const LANDMARKS = [
+        {
+          id: 'lm-inn',
+          name: 'Mount View Inn',
+          subtitle: 'No. 163/1, William Gopallawa Mawatha',
+          distance: 'Property',
+          time: '0 min',
+          query: 'Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka',
+          zoom: 16
+        },
+        {
+          id: 'lm-temple',
+          name: 'Temple of the Sacred Tooth Relic',
+          subtitle: 'Sri Dalada Maligawa · UNESCO Site',
+          distance: '3.2 km',
+          time: '8 min drive',
+          query: 'Sri+Dalada+Maligawa,+Kandy,+Sri+Lanka',
+          zoom: 16
+        },
+        {
+          id: 'lm-gardens',
+          name: 'Royal Botanical Gardens, Peradeniya',
+          subtitle: '147-Acre Royal Flora Reserve',
+          distance: '4.1 km',
+          time: '10 min drive',
+          query: 'Royal+Botanic+Gardens,+Peradeniya,+Sri+Lanka',
+          zoom: 15
+        },
+        {
+          id: 'lm-lake',
+          name: 'Kandy Lake & Upper Lake Drive',
+          subtitle: 'Scenic Promenade & Panoramic Views',
+          distance: '2.8 km',
+          time: '7 min drive',
+          query: 'Kandy+Lake,+Kandy,+Sri+Lanka',
+          zoom: 16
+        },
+        {
+          id: 'lm-rail',
+          name: 'Kandy Railway Station',
+          subtitle: 'Scenic Ella & Colombo Rail Link',
+          distance: '2.1 km',
+          time: '6 min drive',
+          query: 'Kandy+Railway+Station,+Kandy,+Sri+Lanka',
+          zoom: 16
+        },
+        {
+          id: 'lm-buddha',
+          name: 'Bahirawakanda Vihara Buddha Statue',
+          subtitle: 'Iconic Hilltop Sanctuary',
+          distance: '3.4 km',
+          time: '9 min drive',
+          query: 'Bahiravokanda+Vihara+Buddha+Statue,+Kandy,+Sri+Lanka',
+          zoom: 16
+        }
+      ];
+
+      /* ---------------------------------------------------------
+         B. CENTRALIZED APPLICATION STATE
+      --------------------------------------------------------- */
+      const today = new Date();
+      const defaultIn = new Date(today); defaultIn.setDate(today.getDate() + 1);
+      const defaultOut = new Date(today); defaultOut.setDate(today.getDate() + 3);
+
+      function toISODate(d) {
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+
+      const AppState = {
+        currency: 'LKR',
+        checkIn: toISODate(defaultIn),
+        checkOut: toISODate(defaultOut),
+        guests: 2,
+        activeDetailId: null,
+        detailSequence: [...SUITE_IDS, ...EXPERIENCE_IDS],
+        mapMode: 'm',
+        activeLandmarkId: 'lm-inn',
+        selectedAddons: new Set(),
+        lastConfirmationText: ''
+      };
+
+      /* ---------------------------------------------------------
+         C. FORMATTING & UTILITY HELPERS
+      --------------------------------------------------------- */
+      function formatMoney(lkr, usd) {
+        return AppState.currency === 'LKR'
+          ? 'LKR ' + Math.round(lkr).toLocaleString('en-US')
+          : 'USD ' + Math.round(usd).toLocaleString('en-US');
+      }
+
+      function getNights(inStr, outStr) {
+        const s = new Date(inStr);
+        const e = new Date(outStr);
+        if (isNaN(s) || isNaN(e)) return 1;
+        const diff = Math.round((e - s) / 86400000);
+        return diff > 0 ? diff : 1;
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const bar = document.getElementById('toastBar');
+        document.getElementById('toastMessage').textContent = msg;
+        bar.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => bar.classList.remove('is-visible'), 3600);
+      }
+
+      function copyTextSafely(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (err) {
+          showToast('Unable to copy automatically. Please copy manually.');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function refreshIcons() {
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      /* ---------------------------------------------------------
+         D. RENDER SUITES, EXPERIENCES, GALLERY, LANDMARKS
+      --------------------------------------------------------- */
+      function renderSuites() {
+        const grid = document.getElementById('suitesGrid');
+        grid.innerHTML = SUITE_IDS.map((id) => {
+          const s = CATALOG[id];
+          return `
+            <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-3.5 sm:p-4 flex flex-col justify-between">
+              <div>
+                <!-- Rounded Image with Direct 'Quick View Details' & 'Book Suite' Buttons -->
+                <div class="img-frame rounded-2xl aspect-[16/10] w-full cursor-pointer group" data-open-detail="${s.id}">
+                  <img
+                    src="${s.image}"
+                    onerror="this.onerror=null;this.src='https://placehold.co/1200x750/ECE6DC/1C201E?text=${encodeURIComponent(s.title)}';"
+                    alt="${s.title}"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                  <div class="absolute top-3.5 left-3.5">
+                    <span class="micro-label text-[10px] px-3 py-1 rounded-full bg-highland/90 text-limestone">${s.index}</span>
+                  </div>
+                  <div class="img-action-scrim absolute inset-x-0 bottom-0 p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-2">
+                    <button
+                      type="button"
+                      data-open-detail="${s.id}"
+                      class="min-h-[40px] micro-label text-[10px] px-4 py-2 rounded-xl bg-highland/90 text-limestone border border-limestone/25 hover:bg-limestone hover:text-highland transition-colors"
+                    >
+                      Quick View Details
+                    </button>
+                    <button
+                      type="button"
+                      data-book-direct="${s.id}"
+                      class="min-h-[40px] micro-label text-[10px] px-4 py-2 rounded-xl bg-limestone text-highland font-medium hover:bg-gold hover:text-highland transition-colors"
+                    >
+                      Book Suite
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Suite Content -->
+                <div class="px-2 pt-5 pb-4">
+                  <div class="flex flex-wrap items-baseline justify-between gap-3">
+                    <div>
+                      <p class="micro-label text-[9px] text-brass mb-1">${s.subtitle}</p>
+                      <h3 class="font-serif text-2xl sm:text-3xl font-light text-charcoal">${s.title}</h3>
+                    </div>
+                    <div class="text-right">
+                      <span class="font-serif text-2xl text-highland">${formatMoney(s.priceLKR, s.priceUSD)}</span>
+                      <span class="block micro-label text-[9px] text-charcoal/55">Per Night</span>
+                    </div>
+                  </div>
+                  <p class="mt-3 text-sm text-charcoal/70 leading-relaxed">${s.description}</p>
+                </div>
+              </div>
+
+              <!-- Specs Bar -->
+              <div class="mt-2 p-3.5 rounded-xl bg-sand/55 border border-sandBorder/70 grid grid-cols-3 gap-2 text-xs text-charcoal/80">
+                <div><span class="block micro-label text-[8px] text-charcoal/50">Size</span>${s.specs[0].value.split('/')[0]}</div>
+                <div><span class="block micro-label text-[8px] text-charcoal/50">Guests</span>${s.specs[1].value}</div>
+                <div><span class="block micro-label text-[8px] text-charcoal/50">View</span>${s.specs[3].value}</div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function renderExperiences() {
+        const grid = document.getElementById('experiencesGrid');
+        grid.innerHTML = EXPERIENCE_IDS.map((id) => {
+          const exp = CATALOG[id];
+          return `
+            <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-3.5 flex flex-col justify-between">
+              <div>
+                <div class="img-frame rounded-2xl aspect-[4/3] w-full cursor-pointer group" data-open-detail="${exp.id}">
+                  <img
+                    src="${exp.image}"
+                    onerror="this.onerror=null;this.src='https://placehold.co/1000x750/ECE6DC/1C201E?text=${encodeURIComponent(exp.title)}';"
+                    alt="${exp.title}"
+                    class="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                  <div class="img-action-scrim absolute inset-x-0 bottom-0 p-3.5 flex items-center justify-between gap-2">
+                    <span class="micro-label text-[9px] px-2.5 py-1 rounded-full bg-highland/80 text-limestone">${exp.specs[0].value}</span>
+                    <button
+                      type="button"
+                      data-open-detail="${exp.id}"
+                      class="min-h-[40px] micro-label text-[10px] px-3.5 py-2 rounded-xl bg-limestone text-highland font-medium hover:bg-gold transition-colors"
+                    >
+                      View &amp; Book
+                    </button>
+                  </div>
+                </div>
+                <div class="px-2 pt-5 pb-4">
+                  <p class="micro-label text-[9px] text-brass mb-1">${exp.category}</p>
+                  <h3 class="font-serif text-2xl font-light text-charcoal leading-snug">${exp.title}</h3>
+                  <p class="mt-2.5 text-sm text-charcoal/70 leading-relaxed">${exp.description}</p>
+                </div>
+              </div>
+              <div class="px-3.5 py-3 rounded-xl bg-sand/55 border border-sandBorder/70 flex items-center justify-between">
+                <span class="font-serif text-xl text-highland">${formatMoney(exp.priceLKR, exp.priceUSD)} <span class="font-sans text-[10px] text-charcoal/55">/ guest</span></span>
+                <button type="button" data-open-detail="${exp.id}" class="micro-label text-[10px] text-brass hover:text-highland transition-colors">Details &rarr;</button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function renderGallery() {
+        const grid = document.getElementById('galleryGrid');
+        grid.innerHTML = GALLERY_ITEMS.map((g) => `
+          <div class="${g.span} img-frame rounded-2xl ${g.aspect} w-full cursor-pointer group bg-botanical border border-limestone/12" data-open-detail="${g.linkedId}">
+            <img
+              src="${g.image}"
+              onerror="this.onerror=null;this.src='https://placehold.co/1200x800/1E352C/F6F3EE?text=${encodeURIComponent(g.title)}';"
+              alt="${g.title}"
+              class="w-full h-full object-cover"
+              loading="lazy"
+            />
+            <div class="img-action-scrim absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <span class="block micro-label text-[9px] text-gold mb-1">${g.label}</span>
+                <span class="font-serif text-xl sm:text-2xl font-light text-limestone">${g.title}</span>
+              </div>
+              <button
+                type="button"
+                data-open-detail="${g.linkedId}"
+                class="min-h-[40px] micro-label text-[10px] px-4 py-2 rounded-xl bg-limestone text-highland font-medium hover:bg-gold transition-colors"
+              >
+                View Details &amp; Book
+              </button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function renderLandmarks() {
+        const list = document.getElementById('landmarkList');
+        list.innerHTML = LANDMARKS.map((lm, idx) => {
+          const isActive = lm.id === AppState.activeLandmarkId;
+          return `
+            <button
+              type="button"
+              data-landmark="${lm.id}"
+              class="landmark-card w-full text-left px-4 py-3.5 rounded-xl bg-limestone border border-sandBorder flex items-center justify-between gap-4 hover:border-brass/50 ${isActive ? 'is-active' : ''}"
+            >
+              <div>
+                <div class="flex items-center gap-2.5">
+                  <span class="lm-accent micro-label text-[9px] text-brass">0${idx + 1}</span>
+                  <span class="font-serif text-lg leading-snug">${lm.name}</span>
+                </div>
+                <p class="lm-muted text-xs text-charcoal/60 mt-0.5 pl-6">${lm.subtitle}</p>
+              </div>
+              <div class="text-right shrink-0">
+                <span class="block micro-label text-[10px] font-medium">${lm.time}</span>
+                <span class="lm-muted block text-[11px] text-charcoal/55 mt-0.5">${lm.distance}</span>
+              </div>
+            </button>
+          `;
+        }).join('');
+      }
+
+      function updateMapFrame() {
+        const lm = LANDMARKS.find((l) => l.id === AppState.activeLandmarkId) || LANDMARKS[0];
+        const iframe = document.getElementById('googleMapFrame');
+        iframe.src = `https://maps.google.com/maps?q=${lm.query}&t=${AppState.mapMode}&z=${lm.zoom}&ie=UTF8&iwloc=&output=embed`;
+
+        document.getElementById('activeLandmarkSummary').textContent = `${lm.name} · ${lm.time} (${lm.distance})`;
+        document.getElementById('mapStatusCaption').textContent = `Showing: ${lm.name} — ${lm.subtitle}`;
+        document.getElementById('externalDirectionsLink').href = `https://www.google.com/maps/dir/?api=1&destination=${lm.query}`;
+        document.getElementById('openGoogleMapsBtn').href = `https://www.google.com/maps/search/?api=1&query=${lm.query}`;
+
+        document.querySelectorAll('.map-mode-btn').forEach((btn) => {
+          const active = btn.getAttribute('data-map-mode') === AppState.mapMode;
+          btn.classList.toggle('bg-highland', active);
+          btn.classList.toggle('text-limestone', active);
+          btn.classList.toggle('text-charcoal', !active);
+        });
+        renderLandmarks();
+      }
+
+      /* ---------------------------------------------------------
+         E. RICH IMAGE & DETAIL POPUP MODAL
+      --------------------------------------------------------- */
+      const detailModal = document.getElementById('detailModal');
+
+      function updateDetailEstimator() {
+        const item = CATALOG[AppState.activeDetailId];
+        if (!item) return;
+        const qty = Number(document.getElementById('detailQtyInput').value) || 1;
+        const guests = Number(document.getElementById('detailGuestsInput').value) || 1;
+        const multiplier = item.pricingType === 'night' ? qty : guests;
+        const totalLKR = item.priceLKR * multiplier;
+        const totalUSD = item.priceUSD * multiplier;
+
+        document.getElementById('detailUnitPrice').textContent =
+          `${formatMoney(item.priceLKR, item.priceUSD)} / ${item.pricingType === 'night' ? 'night' : 'guest'}`;
+        document.getElementById('detailEstimatedTotal').textContent = formatMoney(totalLKR, totalUSD);
+      }
+
+      function openDetailModal(itemId) {
+        const item = CATALOG[itemId];
+        if (!item) return;
+        AppState.activeDetailId = itemId;
+
+        document.getElementById('detailImg').src = item.image;
+        document.getElementById('detailImg').alt = item.title;
+        document.getElementById('detailCategoryBadge').textContent = item.category;
+        document.getElementById('detailCaption').textContent = item.caption;
+        document.getElementById('detailSubtitle').textContent = item.subtitle;
+        document.getElementById('detailModalTitle').textContent = item.title;
+        document.getElementById('detailDescription').textContent = item.description;
+
+        document.getElementById('detailSpecsGrid').innerHTML = item.specs.map((sp) => `
+          <div class="p-3 rounded-xl bg-sand/55 border border-sandBorder">
+            <span class="block micro-label text-[8px] text-charcoal/55 mb-0.5">${sp.label}</span>
+            <span class="text-xs font-medium text-charcoal">${sp.value}</span>
+          </div>
+        `).join('');
+
+        document.getElementById('detailAmenitiesList').innerHTML = item.amenities.map((am) => `
+          <li class="flex items-center gap-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-brass shrink-0"></span>
+            <span>${am}</span>
+          </li>
+        `).join('');
+
+        document.getElementById('detailQtyLabel').textContent = item.pricingType === 'night' ? 'Nights' : 'Sessions';
+        document.getElementById('detailGuestsInput').value = String(AppState.guests);
+        updateDetailEstimator();
+
+        detailModal.classList.add('is-open');
+        detailModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeDetailModal() {
+        detailModal.classList.remove('is-open');
+        detailModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      function stepDetailModal(dir) {
+        const seq = AppState.detailSequence;
+        const idx = seq.indexOf(AppState.activeDetailId);
+        const nextIdx = idx === -1 ? 0 : (idx + dir + seq.length) % seq.length;
+        openDetailModal(seq[nextIdx]);
+      }
+
+      /* ---------------------------------------------------------
+         F. CONCIERGE RESERVATION DRAWER
+      --------------------------------------------------------- */
+      const resDrawer = document.getElementById('reservationDrawer');
+      const resForm = document.getElementById('reservationForm');
+      const resConfirmation = document.getElementById('resConfirmation');
+
+      function populateDrawerOptions() {
+        const select = document.getElementById('resItemSelect');
+        const currentVal = select.value || 'suite-01';
+        const items = [...SUITE_IDS, ...EXPERIENCE_IDS].map((id) => CATALOG[id]);
+        select.innerHTML = items.map((item) => `
+          <option value="${item.id}">${item.category} — ${item.title} (${formatMoney(item.priceLKR, item.priceUSD)})</option>
+        `).join('');
+        select.value = currentVal;
+
+        const addonsEl = document.getElementById('addonsContainer');
+        addonsEl.innerHTML = CONCIERGE_ADDONS.map((ad) => {
+          const checked = AppState.selectedAddons.has(ad.id) ? 'checked' : '';
+          return `
+            <label class="flex items-center justify-between gap-3 p-3.5 rounded-xl border border-sandBorder bg-sand/40 cursor-pointer hover:bg-sand/75 transition-colors">
+              <span class="flex items-center gap-3 text-xs text-charcoal">
+                <input type="checkbox" data-addon="${ad.id}" class="addon-checkbox accent-[#14231D] w-4 h-4 rounded" ${checked} />
+                <span>${ad.name}</span>
+              </span>
+              <span class="text-xs font-medium text-highland shrink-0">${formatMoney(ad.priceLKR, ad.priceUSD)}</span>
+            </label>
+          `;
+        }).join('');
+      }
+
+      function updateDrawerTotals() {
+        const itemId = document.getElementById('resItemSelect').value || 'suite-01';
+        const item = CATALOG[itemId] || CATALOG['suite-01'];
+        const checkIn = document.getElementById('resCheckIn').value;
+        const checkOut = document.getElementById('resCheckOut').value;
+        const guests = Number(document.getElementById('resGuests').value) || 2;
+        const nights = getNights(checkIn, checkOut);
+
+        const baseMult = item.pricingType === 'night' ? nights : guests;
+        const baseLKR = item.priceLKR * baseMult;
+        const baseUSD = item.priceUSD * baseMult;
+
+        let addonsLKR = 0;
+        let addonsUSD = 0;
+        CONCIERGE_ADDONS.forEach((ad) => {
+          if (AppState.selectedAddons.has(ad.id)) {
+            addonsLKR += ad.priceLKR;
+            addonsUSD += ad.priceUSD;
+          }
+        });
+
+        const taxLKR = (baseLKR + addonsLKR) * 0.1;
+        const taxUSD = (baseUSD + addonsUSD) * 0.1;
+        const totalLKR = baseLKR + addonsLKR + taxLKR;
+        const totalUSD = baseUSD + addonsUSD + taxUSD;
+
+        const unitWord = item.pricingType === 'night'
+          ? `${nights} ${nights === 1 ? 'Night' : 'Nights'}`
+          : `${guests} ${guests === 1 ? 'Guest' : 'Guests'}`;
+
+        document.getElementById('sumBaseLabel').textContent = `${item.title} (${unitWord})`;
+        document.getElementById('sumBaseVal').textContent = formatMoney(baseLKR, baseUSD);
+        document.getElementById('sumAddonsVal').textContent = formatMoney(addonsLKR, addonsUSD);
+        document.getElementById('sumTaxVal').textContent = formatMoney(taxLKR, taxUSD);
+        document.getElementById('sumTotalVal').textContent = formatMoney(totalLKR, totalUSD);
+
+        return { item, nights, totalFormatted: formatMoney(totalLKR, totalUSD) };
+      }
+
+      function openReservationDrawer(opts = {}) {
+        resForm.classList.remove('hidden');
+        resConfirmation.classList.add('hidden');
+        document.getElementById('resErrorBox').classList.add('hidden');
+
+        if (opts.addTransfer) {
+          AppState.selectedAddons.add('addon-transfer');
+        }
+        populateDrawerOptions();
+
+        if (opts.itemId && CATALOG[opts.itemId]) {
+          const targetId = CATALOG[opts.itemId].linkedBookId || opts.itemId;
+          document.getElementById('resItemSelect').value = targetId;
+        }
+        document.getElementById('resCheckIn').value = opts.checkIn || AppState.checkIn;
+        document.getElementById('resCheckOut').value = opts.checkOut || AppState.checkOut;
+        document.getElementById('resGuests').value = String(opts.guests || AppState.guests);
+
+        updateDrawerTotals();
+        resDrawer.classList.add('is-open');
+        resDrawer.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeReservationDrawer() {
+        resDrawer.classList.remove('is-open');
+        resDrawer.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      /* ---------------------------------------------------------
+         G. GLOBAL CURRENCY SYNCHRONIZATION
+      --------------------------------------------------------- */
+      function setCurrency(curr) {
+        AppState.currency = curr;
+        document.querySelectorAll('.currency-btn').forEach((btn) => {
+          const match = btn.getAttribute('data-currency') === curr;
+          btn.classList.toggle('bg-gold', match);
+          btn.classList.toggle('text-highland', match);
+          btn.classList.toggle('opacity-70', !match);
+        });
+        renderSuites();
+        renderExperiences();
+        populateDrawerOptions();
+        updateDrawerTotals();
+        if (AppState.activeDetailId) updateDetailEstimator();
+      }
+
+      /* ---------------------------------------------------------
+         H. EVENT DELEGATION & INTERACTIONS
+      --------------------------------------------------------- */
+      document.addEventListener('click', (e) => {
+        const currBtn = e.target.closest('[data-currency]');
+        if (currBtn) {
+          setCurrency(currBtn.getAttribute('data-currency'));
+          return;
+        }
+
+        const bookDirectBtn = e.target.closest('[data-book-direct]');
+        if (bookDirectBtn) {
+          e.stopPropagation();
+          openReservationDrawer({ itemId: bookDirectBtn.getAttribute('data-book-direct') });
+          return;
+        }
+
+        const detailTrigger = e.target.closest('[data-open-detail]');
+        if (detailTrigger) {
+          openDetailModal(detailTrigger.getAttribute('data-open-detail'));
+          return;
+        }
+
+        const drawerTrigger = e.target.closest('[data-open-drawer]');
+        if (drawerTrigger) {
+          openReservationDrawer();
+          return;
+        }
+
+        const lmBtn = e.target.closest('[data-landmark]');
+        if (lmBtn) {
+          AppState.activeLandmarkId = lmBtn.getAttribute('data-landmark');
+          updateMapFrame();
+          return;
+        }
+
+        const mapModeBtn = e.target.closest('[data-map-mode]');
+        if (mapModeBtn) {
+          AppState.mapMode = mapModeBtn.getAttribute('data-map-mode');
+          updateMapFrame();
+          return;
+        }
+      });
+
+      // Detail Modal Controls
+      document.getElementById('closeDetailModalBtn').addEventListener('click', closeDetailModal);
+      document.getElementById('closeDetailModalMobileBtn').addEventListener('click', closeDetailModal);
+      document.getElementById('detailPrevBtn').addEventListener('click', () => stepDetailModal(-1));
+      document.getElementById('detailNextBtn').addEventListener('click', () => stepDetailModal(1));
+      document.getElementById('detailQtyInput').addEventListener('change', updateDetailEstimator);
+      document.getElementById('detailGuestsInput').addEventListener('change', updateDetailEstimator);
+      detailModal.addEventListener('click', (e) => {
+        if (e.target === detailModal) closeDetailModal();
+      });
+
+      document.getElementById('detailReserveBtn').addEventListener('click', () => {
+        const itemId = AppState.activeDetailId;
+        const guests = Number(document.getElementById('detailGuestsInput').value) || 2;
+        const qty = Number(document.getElementById('detailQtyInput').value) || 2;
+        const item = CATALOG[itemId];
+
+        let outDate = AppState.checkOut;
+        if (item && item.pricingType === 'night') {
+          const d = new Date(AppState.checkIn);
+          d.setDate(d.getDate() + qty);
+          outDate = toISODate(d);
+        }
+
+        closeDetailModal();
+        openReservationDrawer({ itemId, guests, checkIn: AppState.checkIn, checkOut: outDate });
+      });
+
+      // Drawer Controls
+      document.getElementById('closeDrawerBtn').addEventListener('click', closeReservationDrawer);
+      document.getElementById('doneConfBtn').addEventListener('click', closeReservationDrawer);
+      resDrawer.addEventListener('click', (e) => {
+        if (e.target === resDrawer) closeReservationDrawer();
+      });
+
+      ['resItemSelect', 'resCheckIn', 'resCheckOut', 'resGuests'].forEach((id) => {
+        document.getElementById(id).addEventListener('change', updateDrawerTotals);
+      });
+
+      document.getElementById('addonsContainer').addEventListener('change', (e) => {
+        if (e.target.classList.contains('addon-checkbox')) {
+          const id = e.target.getAttribute('data-addon');
+          if (e.target.checked) AppState.selectedAddons.add(id);
+          else AppState.selectedAddons.delete(id);
+          updateDrawerTotals();
+        }
+      });
+
+      resForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('resName').value.trim();
+        const email = document.getElementById('resEmail').value.trim();
+        const phone = document.getElementById('resPhone').value.trim();
+        const checkIn = document.getElementById('resCheckIn').value;
+        const checkOut = document.getElementById('resCheckOut').value;
+        const errBox = document.getElementById('resErrorBox');
+
+        if (!name || !email || !phone) {
+          errBox.textContent = 'Please complete your full name, email address, and phone number.';
+          errBox.classList.remove('hidden');
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          errBox.textContent = 'Please enter a valid email address.';
+          errBox.classList.remove('hidden');
+          return;
+        }
+        if (new Date(checkOut) <= new Date(checkIn)) {
+          errBox.textContent = 'Check-out date must be after your check-in date.';
+          errBox.classList.remove('hidden');
+          return;
+        }
+
+        errBox.classList.add('hidden');
+        const summary = updateDrawerTotals();
+        const bookingId = `MVI-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+
+        document.getElementById('confName').textContent = name;
+        document.getElementById('confItem').textContent = summary.item.title;
+        document.getElementById('confId').textContent = bookingId;
+        document.getElementById('confDates').textContent = `${checkIn} to ${checkOut} (${summary.nights} nights)`;
+        document.getElementById('confTotal').textContent = summary.totalFormatted;
+
+        AppState.lastConfirmationText = `Mount View Inn Kandy | Ref: ${bookingId} | Guest: ${name} | ${summary.item.title} | ${checkIn} to ${checkOut} | Total: ${summary.totalFormatted}`;
+
+        resForm.classList.add('hidden');
+        resConfirmation.classList.remove('hidden');
+        refreshIcons();
+        showToast(`Booking inquiry ${bookingId} confirmed.`);
+      });
+
+      document.getElementById('copyConfBtn').addEventListener('click', () => {
+        copyTextSafely(AppState.lastConfirmationText, 'Booking confirmation copied to clipboard.');
+      });
+
+      // Hero Availability Form
+      document.getElementById('heroBookingForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const checkIn = document.getElementById('heroCheckIn').value;
+        const checkOut = document.getElementById('heroCheckOut').value;
+        const guests = Number(document.getElementById('heroGuests').value) || 2;
+        if (new Date(checkOut) <= new Date(checkIn)) {
+          showToast('Check-out date must be after check-in date.');
+          return;
+        }
+        AppState.checkIn = checkIn;
+        AppState.checkOut = checkOut;
+        AppState.guests = guests;
+        openReservationDrawer({ checkIn, checkOut, guests });
+      });
+
+      // Footer Concierge Newsletter Form
+      document.getElementById('footerInquiryForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = document.getElementById('footerEmailInput');
+        if (!input.value.trim()) return;
+        showToast('Thank you! Our Kandy concierge will be in touch shortly.');
+        input.value = '';
+      });
+
+      // Map Action Buttons
+      document.getElementById('copyAddressBtn').addEventListener('click', () => {
+        copyTextSafely('Mount View Inn, No. 163/1, William Gopallawa Mawatha, Kandy 20000, Sri Lanka', 'Address copied to clipboard.');
+      });
+
+      document.getElementById('arrangeTransferBtn').addEventListener('click', () => {
+        openReservationDrawer({ addTransfer: true });
+      });
+
+      // Back to Top
+      const backToTopBtn = document.getElementById('backToTopBtn');
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Mobile Drawer Controls
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      function toggleMobileMenu(open) {
+        mobileDrawer.classList.toggle('is-open', open);
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+        document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => toggleMobileMenu(true));
+      document.getElementById('closeMobileMenuBtn').addEventListener('click', () => toggleMobileMenu(false));
+      mobileDrawer.addEventListener('click', (e) => {
+        if (e.target === mobileDrawer) toggleMobileMenu(false);
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((el) => {
+        el.addEventListener('click', () => toggleMobileMenu(false));
+      });
+
+      // Sticky Header + Active Nav + Back-to-Top on Scroll
+      const header = document.getElementById('siteHeader');
+      const sections = ['heritage', 'residences', 'experiences', 'gallery', 'reviews', 'location'];
+      function onScroll() {
+        const y = window.scrollY;
+        const scrolled = y > 40;
+        header.classList.toggle('is-scrolled', scrolled);
+        header.classList.toggle('is-transparent', !scrolled);
+        backToTopBtn.classList.toggle('is-visible', y > 480);
+
+        let current = '';
+        sections.forEach((id) => {
+          const el = document.getElementById(id);
+          if (el && y >= el.offsetTop - 160) current = id;
+        });
+        document.querySelectorAll('.nav-link').forEach((link) => {
+          link.classList.toggle('is-active', link.getAttribute('href') === `#${current}`);
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Global Keyboard Esc & Arrow Support
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (detailModal.classList.contains('is-open')) closeDetailModal();
+          else if (resDrawer.classList.contains('is-open')) closeReservationDrawer();
+          else if (mobileDrawer.classList.contains('is-open')) toggleMobileMenu(false);
+        } else if (detailModal.classList.contains('is-open')) {
+          if (e.key === 'ArrowLeft') stepDetailModal(-1);
+          if (e.key === 'ArrowRight') stepDetailModal(1);
+        }
+      });
+
+      // Scroll Reveal Observer
+      function initReveal() {
+        const els = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window)) {
+          els.forEach((el) => el.classList.add('is-visible'));
+          return;
+        }
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        els.forEach((el) => obs.observe(el));
+      }
+
+      /* ---------------------------------------------------------
+         I. INITIALIZATION
+      --------------------------------------------------------- */
+      window.addEventListener('DOMContentLoaded', () => {
+        const minStr = toISODate(today);
+        ['heroCheckIn', 'heroCheckOut', 'resCheckIn', 'resCheckOut'].forEach((id) => {
+          document.getElementById(id).min = minStr;
+        });
+        document.getElementById('heroCheckIn').value = AppState.checkIn;
+        document.getElementById('heroCheckOut').value = AppState.checkOut;
+        document.getElementById('currentYear').textContent = today.getFullYear();
+
+        setCurrency('LKR');
+        renderGallery();
+        renderLandmarks();
+        onScroll();
+        initReveal();
+        refreshIcons();
+      });
+    })();
+  </script>
+</body>
+</html>
