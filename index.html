@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mount View Inn — Kandy, Sri Lanka | Hillside Boutique Retreat</title>
-  <meta name="description" content="Mount View Inn — A refined hillside boutique retreat and heritage stay at No. 163/1, William Gopallawa Mawatha, Kandy, Sri Lanka." />
+  <title>Mount View Inn — Comfortable Rooms & Restaurant in Kandy, Sri Lanka</title>
+  <meta name="description" content="Mount View Inn at No. 163/1, William Gopallawa Mawatha, Kandy 20000, Sri Lanka. Comfortable hillside rooms, on-site restaurant, parking and Wi-Fi." />
 
   <!-- Google Fonts: Cormorant Garamond & DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -172,6 +172,13 @@
     .img-frame:hover img {
       transform: scale(1.045);
     }
+    img.property-photo {
+      filter: contrast(1.06) saturate(1.08) brightness(1.02);
+      transition: filter 0.45s ease, transform 0.95s var(--ease-luxury);
+    }
+    img.property-photo:hover {
+      filter: contrast(1.08) saturate(1.12) brightness(1.03);
+    }
     .img-action-scrim {
       background: linear-gradient(to top, rgba(20, 35, 29, 0.86) 0%, rgba(20, 35, 29, 0.28) 52%, rgba(20, 35, 29, 0) 100%);
     }
@@ -258,13 +265,16 @@
   <header id="siteHeader" class="site-header is-transparent fixed top-0 left-0 right-0 z-40">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 h-16 md:h-20 flex items-center justify-between gap-2 sm:gap-4">
       <!-- Brand Wordmark -->
-      <a href="#top" class="flex items-center gap-2 sm:gap-3 group shrink-0 min-w-0" aria-label="Mount View Inn Home">
+      <a href="#top" class="flex items-center gap-2 sm:gap-3 group flex-1 min-w-0" aria-label="Mount View Inn Home">
         <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-current/25 flex items-center justify-center bg-current/10 shrink-0">
           <i data-lucide="mountain" class="w-4 h-4"></i>
         </span>
-        <span class="flex flex-col leading-none">
-          <span class="font-serif text-sm sm:text-base lg:text-lg tracking-[0.12em] uppercase font-medium whitespace-nowrap">Mount View Inn</span>
-          <span class="micro-label text-[8px] sm:text-[9px] mt-0.5 sm:mt-1 opacity-80 tracking-[0.2em] whitespace-nowrap">Kandy, Sri Lanka</span>
+        <span class="flex flex-col leading-none min-w-0">
+          <span class="font-serif text-sm sm:text-base lg:text-lg tracking-[0.12em] uppercase font-medium truncate">Mount View Inn</span>
+          <span class="micro-label text-[8px] sm:text-[9px] mt-0.5 sm:mt-1 opacity-80 tracking-[0.1em] sm:tracking-[0.2em] truncate">
+            <span class="sm:hidden">Kandy, Sri Lanka</span>
+            <span class="hidden sm:inline">Comfortable Rooms &amp; Restaurant · Kandy</span>
+          </span>
         </span>
       </a>
 
@@ -296,7 +306,7 @@
           <button type="button" data-currency="LKR" class="currency-btn px-2.5 py-1.5 rounded-full micro-label text-[9px] leading-none transition-all">LKR</button>
           <button type="button" data-currency="USD" class="currency-btn px-2.5 py-1.5 rounded-full micro-label text-[9px] leading-none transition-all">USD</button>
         </div>
-        <button type="button" id="mobileMenuBtn" class="min-h-[40px] min-w-[40px] flex items-center justify-center rounded-xl border border-current/25 bg-current/10 focus:outline-none" aria-label="Open Menu" aria-expanded="false">
+        <button type="button" id="mobileMenuBtn" class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-current/25 bg-current/10 focus:outline-none" aria-label="Open Menu" aria-expanded="false">
           <i data-lucide="menu" class="w-5 h-5"></i>
         </button>
       </div>
@@ -310,7 +320,7 @@
         <div class="flex items-center justify-between pb-5 border-b border-sandBorder">
           <div class="flex flex-col leading-none">
             <span class="font-serif text-lg tracking-[0.14em] uppercase font-medium whitespace-nowrap">Mount View Inn</span>
-            <span class="micro-label text-[9px] mt-1 text-charcoal/60">Kandy, Sri Lanka</span>
+            <span class="micro-label text-[9px] mt-1 text-charcoal/60">Comfortable Rooms & Restaurant — Kandy, Sri Lanka</span>
           </div>
           <button type="button" id="closeMobileMenuBtn" class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl border border-sandBorder hover:bg-sand transition-colors" aria-label="Close Menu">
             <i data-lucide="x" class="w-5 h-5"></i>
@@ -350,35 +360,36 @@
     <!-- Atmospheric Background Photo -->
     <div class="absolute inset-0 z-0">
       <img
-        src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=2400&q=85"
-        onerror="this.onerror=null;this.src='https://placehold.co/2400x1400/14231D/F6F3EE?text=Mount+View+Inn+Kandy';"
-        alt="Mount View Inn hillside boutique retreat overlooking Kandy misty mountains"
-        class="w-full h-full object-cover object-center"
+        src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no"
+        onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no';"
+        alt="Mount View Inn gate and signboard entrance in Kandy"
+        class="property-photo w-full h-full object-cover object-center"
+        referrerpolicy="no-referrer"
       />
       <div class="hero-scrim absolute inset-0"></div>
     </div>
 
     <!-- Hero Content & Floating Rounded Availability Bar -->
-    <div class="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-6 md:px-10 lg:px-14 pt-24 sm:pt-28 md:pt-32 pb-6 sm:pb-8 md:pb-12">
+    <div class="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-6 md:px-10 lg:px-14 pt-24 sm:pt-28 md:pt-32 pb-8 md:pb-12">
       <!-- Bottom-Left Editorial Headline -->
       <div class="max-w-2xl mb-7 sm:mb-10 md:mb-12">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-highland/70 backdrop-blur-md border border-limestone/25 mb-5">
           <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold shrink-0"></i>
-          <span class="micro-label text-[9px] sm:text-[10px] text-limestone tracking-[0.16em]">7.2876° N &middot; 80.6295° E &middot; Kandy</span>
+          <span class="micro-label text-[9px] sm:text-[10px] text-limestone tracking-[0.16em]">7.2855687° N &middot; 80.6283015° E &middot; Kandy</span>
         </div>
 
         <h1 class="font-serif font-light text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] leading-[1.04] tracking-[-0.015em] text-limestone drop-shadow-sm">
-          Above the Mist,<br />
-          Within the <em class="italic font-light text-gold">Heritage.</em>
+          Mount View Inn,<br />
+          <em class="italic font-light text-gold">Kandy.</em>
         </h1>
 
         <p class="mt-4 sm:mt-5 text-sm md:text-base leading-relaxed text-limestone/90 max-w-xl font-light">
-          An intimate hillside boutique retreat at No. 163/1, William Gopallawa Mawatha—crafted in warm limestone and Kandyan timber, minutes from the sacred lake and royal gardens.
+          Comfortable Rooms and Restaurant — Kandy, Sri Lanka. A hillside stay at No. 163/1, William Gopallawa Mawatha with parking, Wi-Fi and easy access to Kandy city and nearby landmarks.
         </p>
       </div>
 
       <!-- Sleek Floating Glass/Ivory Availability Booking Bar (rounded-2xl) -->
-      <form id="heroBookingForm" class="w-full rounded-2xl bg-limestone/95 backdrop-blur-md text-charcoal p-3 sm:p-4 border border-limestone/40 shadow-luxury grid grid-cols-2 lg:grid-cols-12 gap-2.5 sm:gap-3 items-end">
+      <form id="heroBookingForm" class="w-full rounded-2xl bg-limestone/95 backdrop-blur-md text-charcoal p-3 sm:p-4 border border-limestone/40 shadow-luxury grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5 sm:gap-3 items-end">
         <div class="col-span-1 lg:col-span-3">
           <label for="heroCheckIn" class="flex items-center gap-1.5 micro-label text-[9px] text-charcoal/70 mb-1 px-1">
             <i data-lucide="calendar" class="w-3 h-3 text-brass shrink-0"></i>
@@ -395,7 +406,7 @@
           <input type="date" id="heroCheckOut" name="checkOut" class="w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-sand/70 border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland" required />
         </div>
 
-        <div class="col-span-2 sm:col-span-1 lg:col-span-3">
+        <div class="col-span-1 lg:col-span-3">
           <label for="heroGuests" class="flex items-center gap-1.5 micro-label text-[9px] text-charcoal/70 mb-1 px-1">
             <i data-lucide="users" class="w-3 h-3 text-brass shrink-0"></i>
             <span>Guests</span>
@@ -409,7 +420,7 @@
           </select>
         </div>
 
-        <div class="col-span-2 sm:col-span-1 lg:col-span-3">
+        <div class="col-span-1 lg:col-span-3">
           <button type="submit" class="w-full min-h-[46px] py-3 px-5 rounded-xl bg-highland text-limestone micro-label text-[11px] hover:bg-botanical transition-colors flex items-center justify-center gap-2 shadow-soft">
             <span>Check Availability</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -434,10 +445,10 @@
 
         <div class="mt-6 space-y-4 text-[15px] leading-[1.8] text-charcoal/75">
           <p>
-            Set along the leafy ridge of William Gopallawa Mawatha, Mount View Inn was conceived as a calm architectural sanctuary overlooking Kandy’s emerald valleys. Natural limestone walls, handcrafted teak louvers, and deep shaded verandas invite the cool highland breeze indoors.
+            Mount View Inn is a comfortable hillside guest inn at No. 163/1, William Gopallawa Mawatha, Kandy 20000, Sri Lanka. The property offers comfortable rooms and an on-site restaurant serving Sri Lankan and Western meals.
           </p>
           <p>
-            Whether arriving off the scenic hill-country railway or seeking a restorative base near the Temple of the Sacred Tooth Relic, every stay is shaped by unhurried Kandyan hospitality, single-estate Ceylon tea, and 24-hour concierge care.
+            Guests can use on-site parking and Wi-Fi, with easy access to Kandy city, Kandy Railway Station, Kandy Lake, the Temple of the Sacred Tooth Relic and Royal Botanical Gardens Peradeniya.
           </p>
         </div>
 
@@ -445,15 +456,15 @@
         <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div class="p-4 rounded-2xl bg-sand/60 border border-sandBorder">
             <p class="micro-label text-[9px] text-brass mb-1">Address</p>
-            <p class="font-serif text-lg text-charcoal leading-snug">163/1 William Gopallawa Mw</p>
+            <p class="font-serif text-lg text-charcoal leading-snug">No. 163/1, William Gopallawa Mawatha</p>
           </div>
           <div class="p-4 rounded-2xl bg-sand/60 border border-sandBorder">
             <p class="micro-label text-[9px] text-brass mb-1">Connectivity</p>
-            <p class="font-serif text-lg text-charcoal leading-snug">6 min to Kandy Rail</p>
+            <p class="font-serif text-lg text-charcoal leading-snug">Easy access to Kandy Railway Station</p>
           </div>
           <div class="p-4 rounded-2xl bg-sand/60 border border-sandBorder">
-            <p class="micro-label text-[9px] text-brass mb-1">Concierge</p>
-            <p class="font-serif text-lg text-charcoal leading-snug">24/7 Butler &amp; Chauffeur</p>
+            <p class="micro-label text-[9px] text-brass mb-1">On-Site</p>
+            <p class="font-serif text-lg text-charcoal leading-snug">Restaurant, Parking &amp; Wi-Fi</p>
           </div>
         </div>
       </div>
@@ -462,11 +473,12 @@
       <div class="lg:col-span-6 reveal reveal-delay-1">
         <div class="img-frame rounded-2xl aspect-[4/5] w-full border border-sandBorder shadow-luxury group cursor-pointer" data-open-detail="heritage-main">
           <img
-            src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85"
-            onerror="this.onerror=null;this.src='https://placehold.co/1000x1250/ECE6DC/1C201E?text=Mount+View+Inn+Terrace';"
-            alt="Mount View Inn hillside veranda overlooking Kandy valley"
-            class="w-full h-full object-cover"
+            src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4iV83D-4Wucm1mXZE3z6CJpLK1-Uw53eJi04nAGhzljPcAoxqf8lYzTRFB5Q2L087j3sy7Jjci41O3A2wXCh6zCvcZUfS8uSQ3WsRcq29dJ6zz1Ho9fBVpipLLBlcz-Ejhsrs4=w1600-h900-k-no"
+            onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no';"
+            alt="Real Mount View Inn property photo"
+            class="property-photo w-full h-full object-cover"
             loading="lazy"
+            referrerpolicy="no-referrer"
           />
           <div class="img-action-scrim absolute inset-x-0 bottom-0 p-5 sm:p-6 flex flex-wrap items-end justify-between gap-4">
             <div class="text-limestone">
@@ -496,7 +508,7 @@
             02 &middot; Residences &amp; Suites
           </span>
           <h2 class="font-serif font-light text-4xl md:text-5xl leading-[1.08] text-charcoal">
-            Four Distinct <em class="italic font-light text-highland">Sanctuaries.</em>
+            Comfortable <em class="italic font-light text-highland">Hillside Rooms.</em>
           </h2>
         </div>
         <p class="text-sm text-charcoal/70 max-w-md leading-relaxed">
@@ -562,66 +574,22 @@
       </div>
       <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sand/70 border border-sandBorder text-xs font-medium text-highland">
         <i data-lucide="star" class="w-4 h-4 fill-brass text-brass"></i>
-        <span>4.9 / 5.0 Average Rating &middot; Verified Stays</span>
+        <span>3.8 ★ Google Rating &middot; 207+ Google Reviews</span>
       </div>
     </div>
 
     <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
       <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-7 flex flex-col justify-between reveal">
-        <div>
-          <div class="flex items-center gap-1 text-brass mb-4">
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-          </div>
-          <p class="font-serif text-xl leading-relaxed text-charcoal">
-            “Waking up to the mist rolling over Kandy from the Highland Veranda Suite was unforgettable. Warm, quiet, and effortlessly refined.”
-          </p>
-        </div>
-        <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between text-xs text-charcoal/65">
-          <span class="font-medium text-charcoal">Elena &amp; Marcus V.</span>
-          <span>Zurich &middot; Highland Veranda</span>
-        </div>
+        <div><p class="micro-label text-[10px] text-brass mb-3">Google Rating</p><p class="font-serif text-5xl text-highland">3.8 ★</p><p class="mt-3 text-sm text-charcoal/70 leading-relaxed">Mount View Inn has a 3.8-star Google rating from 207+ reviews.</p></div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Mount+View+Inn,+7.2855687,+80.6283015" target="_blank" rel="noopener noreferrer" class="mt-6 pt-4 border-t border-sandBorder text-xs font-medium text-brass hover:text-highland">View current Google reviews →</a>
       </article>
-
       <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-7 flex flex-col justify-between reveal reveal-delay-1">
-        <div>
-          <div class="flex items-center gap-1 text-brass mb-4">
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-          </div>
-          <p class="font-serif text-xl leading-relaxed text-charcoal">
-            “Our butler arranged a private chauffeur to Peradeniya and the Temple of the Tooth. The Kandyan heritage dinner by candlelight was the highlight of Sri Lanka.”
-          </p>
-        </div>
-        <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between text-xs text-charcoal/65">
-          <span class="font-medium text-charcoal">Aarav &amp; Priya S.</span>
-          <span>London &middot; Misty Valley Pavilion</span>
-        </div>
+        <div><p class="micro-label text-[10px] text-brass mb-3">Review Count</p><p class="font-serif text-5xl text-highland">207+</p><p class="mt-3 text-sm text-charcoal/70 leading-relaxed">Google review count shown by the current Google Maps listing.</p></div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Mount+View+Inn,+7.2855687,+80.6283015" target="_blank" rel="noopener noreferrer" class="mt-6 pt-4 border-t border-sandBorder text-xs font-medium text-brass hover:text-highland">Open Google Maps listing →</a>
       </article>
-
       <article class="luxury-card rounded-2xl bg-limestone border border-sandBorder p-7 flex flex-col justify-between reveal reveal-delay-2">
-        <div>
-          <div class="flex items-center gap-1 text-brass mb-4">
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-            <i data-lucide="star" class="w-3.5 h-3.5 fill-brass"></i>
-          </div>
-          <p class="font-serif text-xl leading-relaxed text-charcoal">
-            “Immaculate architecture, peaceful location just minutes from the railway station, and the best single-estate silver tips tea we tasted anywhere.”
-          </p>
-        </div>
-        <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between text-xs text-charcoal/65">
-          <span class="font-medium text-charcoal">Claire &amp; Thomas D.</span>
-          <span>Melbourne &middot; Royal Penthouse</span>
-        </div>
+        <div><p class="micro-label text-[10px] text-brass mb-3">Current Guest Feedback</p><p class="font-serif text-2xl leading-snug text-charcoal">Read current guest comments on Google.</p><p class="mt-3 text-sm text-charcoal/70 leading-relaxed">No invented review quotes are displayed. The latest Google reviews are available directly from the listing.</p></div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Mount+View+Inn,+7.2855687,+80.6283015" target="_blank" rel="noopener noreferrer" class="mt-6 pt-4 border-t border-sandBorder text-xs font-medium text-brass hover:text-highland">Read Google reviews →</a>
       </article>
     </div>
   </section>
@@ -639,7 +607,7 @@
             Poised Between <em class="italic font-light text-highland">Sanctuary &amp; City.</em>
           </h2>
           <p class="mt-2.5 text-sm text-charcoal/70">
-            No. 163/1, William Gopallawa Mawatha, Kandy 20000, Sri Lanka &nbsp;&middot;&nbsp; 7.2876° N, 80.6295° E
+            No. 163/1, William Gopallawa Mawatha, Kandy 20000, Sri Lanka &nbsp;&middot;&nbsp; 7.2855687° N, 80.6283015° E
           </p>
         </div>
 
@@ -659,7 +627,7 @@
           </button>
           <a
             id="openGoogleMapsBtn"
-            href="https://www.google.com/maps/search/?api=1&query=Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka"
+            href="https://www.google.com/maps/search/?api=1&query=Mount+View+Inn,+7.2855687,+80.6283015"
             target="_blank"
             rel="noopener noreferrer"
             class="micro-label text-[10px] px-4 py-2.5 rounded-xl bg-limestone border border-sandBorder text-charcoal hover:bg-highland hover:text-limestone transition-colors flex items-center gap-1.5"
@@ -684,7 +652,7 @@
               <span id="activeLandmarkSummary" class="font-medium text-charcoal">Mount View Inn · Property (0 min)</span>
               <a
                 id="externalDirectionsLink"
-                href="https://www.google.com/maps/dir/?api=1&destination=Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka"
+                href="https://www.google.com/maps/dir/?api=1&destination=7.2855687,+80.6283015"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="micro-label text-[10px] text-brass hover:text-highland transition-colors flex items-center gap-1"
@@ -710,7 +678,7 @@
             <iframe
               id="googleMapFrame"
               title="Mount View Inn Kandy Live Google Map"
-              src="https://maps.google.com/maps?q=Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka&t=m&z=15&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=7.2855687,80.6283015&t=m&z=15&ie=UTF8&iwloc=&output=embed"
               class="w-full h-full border-0"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
@@ -765,24 +733,12 @@
             </span>
             <div class="flex flex-col leading-none">
               <span class="font-serif text-xl tracking-[0.16em] uppercase font-light">Mount View Inn</span>
-              <span class="micro-label text-[9px] mt-1 text-gold tracking-[0.24em]">Kandy, Sri Lanka</span>
+              <span class="micro-label text-[9px] mt-1 text-gold tracking-[0.24em]">Comfortable Rooms & Restaurant — Kandy, Sri Lanka</span>
             </div>
           </div>
           <p class="text-sm text-limestone/65 leading-relaxed max-w-xs">
-            An intimate hillside boutique retreat and heritage stay overlooking the misty valleys of Kandy.
+            Comfortable Rooms and Restaurant — Kandy, Sri Lanka. Comfortable hillside rooms, on-site dining, parking and Wi-Fi.
           </p>
-          <!-- Social Icon Buttons (rounded-full) -->
-          <div class="flex items-center gap-2.5 pt-2">
-            <a href="#top" aria-label="Instagram" class="w-9 h-9 rounded-full border border-limestone/20 flex items-center justify-center text-limestone/80 hover:bg-gold hover:text-highland hover:border-gold transition-colors">
-              <i data-lucide="instagram" class="w-4 h-4"></i>
-            </a>
-            <a href="#top" aria-label="Facebook" class="w-9 h-9 rounded-full border border-limestone/20 flex items-center justify-center text-limestone/80 hover:bg-gold hover:text-highland hover:border-gold transition-colors">
-              <i data-lucide="facebook" class="w-4 h-4"></i>
-            </a>
-            <a href="mailto:reservations@mountviewinnkandy.com" aria-label="Email" class="w-9 h-9 rounded-full border border-limestone/20 flex items-center justify-center text-limestone/80 hover:bg-gold hover:text-highland hover:border-gold transition-colors">
-              <i data-lucide="mail" class="w-4 h-4"></i>
-            </a>
-          </div>
         </div>
 
         <div class="lg:col-span-2 space-y-3">
@@ -803,21 +759,21 @@
             Kandy 20000, Sri Lanka
           </p>
           <div class="text-sm text-limestone/75 space-y-1">
-            <p><a href="tel:+94812234567" class="hover:text-gold transition-colors">+94 81 223 4567</a></p>
-            <p><a href="mailto:reservations@mountviewinnkandy.com" class="hover:text-gold transition-colors">reservations@mountviewinnkandy.com</a></p>
+            <p><a href="tel:+94812228995" class="hover:text-gold transition-colors">+94 81 222 8995 · 081 2228995</a></p>
+            <p><a href="tel:+94762233670" class="hover:text-gold transition-colors">+94 76 223 3670 · WhatsApp 076 2233670</a></p>
           </div>
         </div>
 
         <div class="lg:col-span-3 space-y-4">
-          <p class="micro-label text-[10px] text-gold">Stay Timings</p>
+          <p class="micro-label text-[10px] text-gold">Direct Contact</p>
           <div class="grid grid-cols-2 gap-3 text-sm text-limestone/80">
             <div class="p-3 rounded-xl bg-limestone/5 border border-limestone/10">
-              <span class="block micro-label text-[9px] text-limestone/50 mb-0.5">Check-In</span>
-              <span>12:00 PM</span>
+              <span class="block micro-label text-[9px] text-limestone/50 mb-0.5">Landline</span>
+              <span>081 2228995</span>
             </div>
             <div class="p-3 rounded-xl bg-limestone/5 border border-limestone/10">
-              <span class="block micro-label text-[9px] text-limestone/50 mb-0.5">Check-Out</span>
-              <span>11:00 AM</span>
+              <span class="block micro-label text-[9px] text-limestone/50 mb-0.5">Mobile / WhatsApp</span>
+              <span>076 2233670</span>
             </div>
           </div>
           <button type="button" data-open-drawer="default" class="w-full py-3 rounded-xl border border-gold/45 text-limestone micro-label text-[10px] hover:bg-gold hover:text-highland transition-colors">
@@ -828,23 +784,25 @@
 
       <div class="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-limestone/50">
         <p>&copy; <span id="currentYear">2026</span> Mount View Inn, Kandy. All rights reserved.</p>
-        <p class="micro-label text-[9px] tracking-[0.2em]">7.2876° N, 80.6295° E</p>
+        <p class="micro-label text-[9px] tracking-[0.2em]">7.2855687° N, 80.6283015° E</p>
       </div>
     </div>
   </footer>
 
   <!-- ==================== 10. TWO-COLUMN RICH IMAGE & DETAIL POPUP MODAL ==================== -->
   <div id="detailModal" class="overlay-backdrop fixed inset-0 z-50 bg-charcoal/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-6" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
-    <div class="modal-dialog-box relative w-[94vw] max-w-5xl max-h-[92dvh] bg-limestone text-charcoal rounded-3xl border border-sandBorder overflow-y-auto grid grid-cols-1 lg:grid-cols-12 shadow-luxury">
+    <div class="modal-dialog-box relative w-[94vw] max-w-5xl max-h-[90dvh] bg-limestone text-charcoal rounded-3xl border border-sandBorder overflow-y-auto grid grid-cols-1 lg:grid-cols-12 shadow-luxury">
       <!-- Always-Accessible Mobile Floating Close Button -->
-      <button type="button" id="closeDetailModalMobileBtn" class="lg:hidden fixed sm:absolute top-5 right-5 z-20 w-10 h-10 rounded-full bg-highland/90 text-limestone border border-limestone/25 flex items-center justify-center shadow-luxury" aria-label="Close modal">
+      <button type="button" id="closeDetailModalMobileBtn" class="lg:hidden absolute top-3 right-3 z-20 w-11 h-11 rounded-full bg-highland/90 text-limestone border border-limestone/25 flex items-center justify-center shadow-luxury" aria-label="Close modal">
         <i data-lucide="x" class="w-4 h-4"></i>
       </button>
 
       <!-- Left Column: Full Rounded Photograph, Badges, Caption, Prev/Next -->
-      <div class="lg:col-span-6 bg-highland text-limestone p-4 sm:p-5 flex flex-col justify-between gap-4">
+      <div class="lg:col-span-6 bg-highland text-limestone px-4 pb-4 pt-14 sm:px-5 sm:pb-5 sm:pt-14 lg:p-5 flex flex-col justify-between gap-4">
         <div class="relative flex-1 rounded-2xl overflow-hidden min-h-[240px] sm:min-h-[280px] lg:min-h-[460px]">
-          <img id="detailImg" src="" alt="" class="w-full h-full object-cover min-h-[240px]" />
+          <img id="detailImg" src="" alt="" onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no';" class="property-photo w-full h-full object-cover min-h-[240px]" referrerpolicy="no-referrer" />
+          <span id="detailCategoryBadge" class="absolute top-3 left-3 micro-label text-[9px] px-3 py-1 rounded-full bg-highland/90 text-limestone border border-limestone/20"></span>
+        </div>
         <div class="flex items-center justify-between gap-4 px-1">
           <p id="detailCaption" class="text-xs text-limestone/75 leading-relaxed"></p>
           <div class="flex items-center gap-2 shrink-0">
@@ -859,7 +817,7 @@
       </div>
 
       <!-- Right Column: Specs, Amenities, Live Estimator & Reserve Now -->
-      <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+      <div class="lg:col-span-6 bg-limestone text-charcoal p-5 sm:p-8 flex flex-col justify-between">
         <div>
           <div class="flex items-start justify-between gap-4 pb-5 border-b border-sandBorder">
             <div>
@@ -920,7 +878,7 @@
           </div>
 
           <button type="button" id="detailReserveBtn" class="w-full py-3.5 rounded-xl bg-highland text-limestone micro-label text-[11px] hover:bg-botanical transition-colors flex items-center justify-center gap-2">
-            <span>Reserve Now</span>
+            <span>Inquire / Contact</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
         </div>
@@ -946,7 +904,8 @@
         <!-- Reservation Form -->
         <form id="reservationForm" class="mt-6 space-y-5" novalidate>
           <div>
-            <label for="resItemSelect" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Selected Suite or Experience</label>
+            <label for="resItemSelect" class="block micro-label text-[10px] text-charcoal/65 mb-1.5">Selected Room or Experience</label>
+            <p id="resCurrencyLabel" class="text-xs text-charcoal/65 mb-2">Preferred inquiry currency: LKR</p>
             <select id="resItemSelect" class="w-full px-4 py-3 rounded-xl bg-sand/60 border border-sandBorder text-[16px] md:text-sm text-charcoal focus:outline-none focus:border-highland"></select>
           </div>
 
@@ -1044,15 +1003,15 @@
           <div class="p-6 rounded-2xl bg-sand/75 border border-sandBorder space-y-4">
             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-highland text-limestone micro-label text-[9px]">
               <i data-lucide="check" class="w-3 h-3 text-gold"></i>
-              <span>Reservation Confirmed</span>
+              <span>Inquiry Prepared</span>
             </span>
-            <h3 class="font-serif text-3xl font-light text-charcoal">We Look Forward to Welcoming You.</h3>
+            <h3 class="font-serif text-3xl font-light text-charcoal">Your Inquiry Is Ready.</h3>
             <p class="text-sm text-charcoal/75 leading-relaxed">
-              Thank you, <span id="confName" class="font-medium text-charcoal"></span>. Your concierge inquiry for <span id="confItem" class="font-medium text-charcoal"></span> has been registered.
+              Thank you, <span id="confName" class="font-medium text-charcoal"></span>. Your inquiry for <span id="confItem" class="font-medium text-charcoal"></span> has been prepared.
             </p>
             <div class="pt-4 border-t border-sandBorder space-y-2 text-xs text-charcoal/75">
               <div class="flex justify-between">
-                <span>Reference Code</span>
+                <span>Inquiry Reference</span>
                 <span id="confId" class="font-mono font-semibold text-charcoal">MVI-2026-0000</span>
               </div>
               <div class="flex justify-between">
@@ -1065,6 +1024,7 @@
               </div>
             </div>
           </div>
+          <p class="text-xs text-charcoal/65 leading-relaxed">No booking is confirmed by this website. Call +94 81 222 8995 or WhatsApp +94 76 223 3670 to confirm availability and rates.</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <button type="button" id="copyConfBtn" class="py-3.5 rounded-xl bg-highland text-limestone micro-label text-[10px] hover:bg-botanical transition-colors">
               Copy Confirmation
@@ -1107,232 +1067,23 @@
       --------------------------------------------------------- */
       const CATALOG = {
         'heritage-main': {
-          id: 'heritage-main',
-          linkedBookId: 'suite-01',
-          category: 'Heritage Sanctuary',
-          index: '00',
-          title: 'Mount View Inn — East Veranda',
-          subtitle: 'No. 163/1, William Gopallawa Mawatha, Kandy',
-          pricingType: 'night',
-          priceLKR: 28500,
-          priceUSD: 95,
-          image: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=85',
-          caption: 'Morning light across the elevated East Veranda and misty Kandy foothills.',
-          description: 'Our signature hillside residence blends timeless Kandyan timber craft with warm limestone minimalism. Guests enjoy direct access to the East Veranda for sunrise Ceylon tea and panoramic valley views.',
-          specs: [
-            { label: 'Elevation', value: '510m Above Sea' },
-            { label: 'Kandy Rail', value: '6 min (2.1 km)' },
-            { label: 'Service', value: '24/7 Butler' },
-            { label: 'Dining', value: 'Kandyan & Western' }
-          ],
-          amenities: [
-            'Private Hillside Veranda',
-            'Single-Estate Ceylon Tea Service',
-            'Complimentary Kandyan Breakfast',
-            'High-Speed Fibre Wi-Fi',
-            'Private On-Site Parking',
-            'Chauffeur & Train Transfers'
-          ]
+          id: 'heritage-main', linkedBookId: 'suite-01', category: 'Property', index: '00',
+          title: 'Mount View Inn ? Entrance & Property', subtitle: 'No. 163/1, William Gopallawa Mawatha, Kandy',
+          pricingType: 'night', priceLKR: 0, priceUSD: 0,
+          image: 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no',
+          caption: 'Real Mount View Inn entrance and property photograph.',
+          description: 'Mount View Inn is a comfortable hillside inn at No. 163/1, William Gopallawa Mawatha, Kandy 20000, Sri Lanka. It offers comfortable rooms, an on-site restaurant serving Sri Lankan and Western meals, parking and Wi-Fi.',
+          specs: [{label:'Address',value:'No. 163/1, William Gopallawa Mawatha'},{label:'GPS',value:'7.2855687, 80.6283015'},{label:'Dining',value:'Sri Lankan & Western'},{label:'Facilities',value:'Parking & Wi-Fi'}],
+          amenities: ['Comfortable Hillside Rooms','On-Site Restaurant','Sri Lankan & Western Meals','On-Site Parking','Wi-Fi','Easy Access to Kandy City']
         },
-
-        'suite-01': {
-          id: 'suite-01',
-          linkedBookId: 'suite-01',
-          category: 'Suite 01',
-          index: '01',
-          title: 'Highland Veranda Suite',
-          subtitle: 'Upper Level · Private Teak Veranda',
-          pricingType: 'night',
-          priceLKR: 28500,
-          priceUSD: 95,
-          image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=85',
-          caption: 'Highland Veranda Suite with handcrafted teak furniture and misty valley views.',
-          description: 'Positioned on the upper ridge, this sunlit suite pairs crisp organic cotton linens with warm teak accents and a private veranda overlooking Kandy’s misty canopy.',
-          specs: [
-            { label: 'Size', value: '420 sq ft / 39 m²' },
-            { label: 'Capacity', value: '2 Guests' },
-            { label: 'Bedding', value: '1 King Canopy Bed' },
-            { label: 'View', value: 'Valley & Mist View' }
-          ],
-          amenities: [
-            'Private Timber Veranda',
-            'Rain Shower & Botanical Bath',
-            'Kandyan Breakfast Included',
-            'Artisanal Ceylon Tea Bar',
-            'Silent Air Conditioning',
-            'High-Speed Fibre Wi-Fi'
-          ]
-        },
-
-        'suite-02': {
-          id: 'suite-02',
-          linkedBookId: 'suite-02',
-          category: 'Suite 02',
-          index: '02',
-          title: 'Colonial Heritage Room',
-          subtitle: 'Ground Sanctuary · Botanical Garden Patio',
-          pricingType: 'night',
-          priceLKR: 24500,
-          priceUSD: 82,
-          image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1600&q=85',
-          caption: 'Quiet colonial heritage room opening onto tropical hillside flora.',
-          description: 'A cool, grounded retreat inspired by Ceylon planter estates, opening onto a secluded botanical patio with stone pathways, frangipani trees, and tranquil morning birdsong.',
-          specs: [
-            { label: 'Size', value: '380 sq ft / 35 m²' },
-            { label: 'Capacity', value: '2 Guests' },
-            { label: 'Bedding', value: '1 Queen Teak Bed' },
-            { label: 'View', value: 'Botanical Courtyard' }
-          ],
-          amenities: [
-            'Private Garden Patio',
-            'Stone Rain Shower',
-            'Kandyan Breakfast Included',
-            'Organic Linen Bedding',
-            'In-Room Dining Service',
-            'High-Speed Fibre Wi-Fi'
-          ]
-        },
-
-        'suite-03': {
-          id: 'suite-03',
-          linkedBookId: 'suite-03',
-          category: 'Suite 03',
-          index: '03',
-          title: 'Misty Valley Pavilion',
-          subtitle: 'Corner Elevation · 180° Mountain Panorama',
-          pricingType: 'night',
-          priceLKR: 34500,
-          priceUSD: 115,
-          image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=85',
-          caption: 'Corner pavilion framed toward the dramatic Hanthana mountain range.',
-          description: 'Designed around floor-to-ceiling glass doors that frame the Hanthana peaks, offering a dedicated writing desk, deep lounge daybed, and effortless serenity.',
-          specs: [
-            { label: 'Size', value: '490 sq ft / 45 m²' },
-            { label: 'Capacity', value: '2–3 Guests' },
-            { label: 'Bedding', value: '1 King + Daybed' },
-            { label: 'View', value: '180° Mountain View' }
-          ],
-          amenities: [
-            '180° Wrap-Around Terrace',
-            'Espresso & Highland Tea Station',
-            'Kandyan Breakfast Included',
-            'Dedicated Writing Desk',
-            'Evening Turndown Service',
-            'High-Speed Fibre Wi-Fi'
-          ]
-        },
-
-        'suite-04': {
-          id: 'suite-04',
-          linkedBookId: 'suite-04',
-          category: 'Suite 04',
-          index: '04',
-          title: 'Royal Kandyan Penthouse',
-          subtitle: 'Top Floor · Private Lounge & Roof Terrace',
-          pricingType: 'night',
-          priceLKR: 46500,
-          priceUSD: 155,
-          image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1600&q=85',
-          caption: 'Royal Kandyan Penthouse with expansive living space and 360° ridge views.',
-          description: 'Our flagship residence occupying the highest vantage point of Mount View Inn, featuring two plush sleeping zones, a private dining terrace, and dedicated butler service.',
-          specs: [
-            { label: 'Size', value: '740 sq ft / 69 m²' },
-            { label: 'Capacity', value: '4–5 Guests' },
-            { label: 'Bedding', value: '2 King Beds' },
-            { label: 'View', value: '360° Highland Ridge' }
-          ],
-          amenities: [
-            'Private Panoramic Roof Terrace',
-            'Dedicated Butler Service',
-            'Private In-Suite Dining Table',
-            'Kandyan Breakfast Included',
-            'Complimentary Kandy Rail Transfer',
-            'High-Speed Fibre Wi-Fi'
-          ]
-        },
-
-        'exp-01': {
-          id: 'exp-01',
-          linkedBookId: 'exp-01',
-          category: 'Curated Experience',
-          index: '01',
-          title: 'Ceylon Tea Estate Tasting',
-          subtitle: 'Guided Sensory Flight · 2.5 Hours',
-          pricingType: 'person',
-          priceLKR: 8500,
-          priceUSD: 28,
-          image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1400&q=85',
-          caption: 'Single-estate silver tips, highland oolong, and artisanal Kandyan sweetmeats.',
-          description: 'Hosted on our misty terrace by a local tea sommelier, explore five rare central-highland harvests paired with traditional jaggery and coconut delicacies.',
-          specs: [
-            { label: 'Duration', value: '2.5 Hours' },
-            { label: 'Group Size', value: '1–6 Guests' },
-            { label: 'Setting', value: 'East Veranda' },
-            { label: 'Includes', value: '5 Estate Flights' }
-          ],
-          amenities: [
-            'Private Tea Sommelier',
-            '5 Single-Estate Ceylon Brews',
-            'Artisanal Kandyan Sweetmeats',
-            'Take-Home Silver Tips Tin'
-          ]
-        },
-
-        'exp-02': {
-          id: 'exp-02',
-          linkedBookId: 'exp-02',
-          category: 'Heritage Dining',
-          index: '02',
-          title: 'Private Kandyan Cultural Dinner',
-          subtitle: 'Private 5-Course Dinner · Brass Lamp Setting',
-          pricingType: 'person',
-          priceLKR: 11500,
-          priceUSD: 38,
-          image: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=85',
-          caption: 'Heirloom Kandyan recipes served by candlelight under the highland stars.',
-          description: 'An intimate evening featuring clay-pot curries, heirloom red rice, wood-fired hoppers, and spiced buffalo curd with kithul treacle prepared fresh by our house chef.',
-          specs: [
-            { label: 'Duration', value: 'Evening Service' },
-            { label: 'Group Size', value: '2–6 Guests' },
-            { label: 'Courses', value: '5-Course Tasting' },
-            { label: 'Dietary', value: 'Vegan / GF Ready' }
-          ],
-          amenities: [
-            'Private Candlelit Terrace Table',
-            '5-Course Heirloom Menu',
-            'Fresh King Coconut Welcome',
-            'Dedicated Table Steward'
-          ]
-        },
-
-        'exp-03': {
-          id: 'exp-03',
-          linkedBookId: 'exp-03',
-          category: 'Cultural Circuit',
-          index: '03',
-          title: 'Temple & Botanical Chauffeur Tour',
-          subtitle: 'Half-Day Private Car & Heritage Guide',
-          pricingType: 'person',
-          priceLKR: 14500,
-          priceUSD: 48,
-          image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=85',
-          caption: 'Private chauffeur-guided tour of Kandy’s sacred temple, lake, and royal gardens.',
-          description: 'Experience the evening Thevava ceremony at Sri Dalada Maligawa, stroll the Royal Botanical Gardens at Peradeniya, and pause at Kandy Lake with a private vehicle.',
-          specs: [
-            { label: 'Duration', value: '4.5 Hours' },
-            { label: 'Transport', value: 'Private Luxury AC' },
-            { label: 'Stops', value: '4 Iconic Sites' },
-            { label: 'Departure', value: 'Flexible Timing' }
-          ],
-          amenities: [
-            'Private Chauffeur-Driven Vehicle',
-            'Temple Offering Flowers Included',
-            'Chilled Towels & Mineral Water',
-            'Door-to-Door Concierge Return'
-          ]
-        }
+        'suite-01': {id:'suite-01',linkedBookId:'suite-01',category:'Comfortable Room',index:'01',title:'Main Building & Veranda View',subtitle:'Mount View Inn · Room Inquiry',pricingType:'night',priceLKR:0,priceUSD:0,image:'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no',caption:'Real Mount View Inn main building and veranda view.',description:'Comfortable hillside room accommodation at Mount View Inn. Contact the inn directly for current room availability, room type, capacity and rate.',specs:[{label:'Stay',value:'Comfortable Room'},{label:'Setting',value:'Hillside'},{label:'Wi-Fi',value:'Available'},{label:'Parking',value:'On-Site'}],amenities:['Comfortable Room','Wi-Fi','On-Site Parking','On-Site Restaurant','Sri Lankan & Western Meals','Direct Phone / WhatsApp Contact']},
+        'suite-02': {id:'suite-02',linkedBookId:'suite-02',category:'Comfortable Room',index:'02',title:'Double Guest Room',subtitle:'Mount View Inn · Room Inquiry',pricingType:'night',priceLKR:0,priceUSD:0,image:'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4iV83D-4Wucm1mXZE3z6CJpLK1-Uw53eJi04nAGhzljPcAoxqf8lYzTRFB5Q2L087j3sy7Jjci41O3A2wXCh6zCvcZUfS8uSQ3WsRcq29dJ6zz1Ho9fBVpipLLBlcz-Ejhsrs4=w1600-h900-k-no',caption:'Real Mount View Inn double guest room photo.',description:'Comfortable hillside room accommodation at Mount View Inn. Contact the inn directly for current room availability, room type, capacity and rate.',specs:[{label:'Stay',value:'Comfortable Room'},{label:'Setting',value:'Hillside'},{label:'Wi-Fi',value:'Available'},{label:'Parking',value:'On-Site'}],amenities:['Comfortable Room','Wi-Fi','On-Site Parking','On-Site Restaurant','Sri Lankan & Western Meals','Direct Phone / WhatsApp Contact']},
+        'suite-03': {id:'suite-03',linkedBookId:'suite-03',category:'Comfortable Room',index:'03',title:'Comfort Guest Room',subtitle:'Mount View Inn · Room Inquiry',pricingType:'night',priceLKR:0,priceUSD:0,image:'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/86/45/43/mount-view-inn.jpg?w=1000&h=800&s=1',caption:'Real Mount View Inn comfort guest room photo.',description:'Comfortable hillside room accommodation at Mount View Inn. Contact the inn directly for current room availability, room type, capacity and rate.',specs:[{label:'Stay',value:'Comfortable Room'},{label:'Setting',value:'Hillside'},{label:'Wi-Fi',value:'Available'},{label:'Parking',value:'On-Site'}],amenities:['Comfortable Room','Wi-Fi','On-Site Parking','On-Site Restaurant','Sri Lankan & Western Meals','Direct Phone / WhatsApp Contact']},
+        'suite-04': {id:'suite-04',linkedBookId:'suite-04',category:'Comfortable Room',index:'04',title:'Hillside Balcony & Exterior View',subtitle:'Mount View Inn · Room Inquiry',pricingType:'night',priceLKR:0,priceUSD:0,image:'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/93/d0/fc/mount-view-inn.jpg?w=2100&h=1200&s=1',caption:'Real Mount View Inn hillside balcony and exterior view.',description:'Comfortable hillside room accommodation at Mount View Inn. Contact the inn directly for current room availability, room type, capacity and rate.',specs:[{label:'Stay',value:'Comfortable Room'},{label:'Setting',value:'Hillside'},{label:'Wi-Fi',value:'Available'},{label:'Parking',value:'On-Site'}],amenities:['Comfortable Room','Wi-Fi','On-Site Parking','On-Site Restaurant','Sri Lankan & Western Meals','Direct Phone / WhatsApp Contact']},
+        'exp-01': {id:'exp-01',linkedBookId:'exp-01',category:'On-Site Dining',index:'01',title:'Sri Lankan & Western Restaurant',subtitle:'On-Site Restaurant ? Mount View Inn',pricingType:'person',priceLKR:0,priceUSD:0,image:'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7RRJXVhy6ijPb0o6Ar8CGAmjSP0BHmKX4hwb0eXFcaBSI6G2k_5dH8ZySFPf-SwV203T1qepDXsWL1-qzVS-PCN-DeP3GjweZ2SfYltJHJw1hI6PztAON3QS7HO_u2vhPyfrB3=w1600-h900-k-no',caption:'Real Mount View Inn property photograph.',description:'Mount View Inn has an on-site restaurant serving Sri Lankan and Western meals. Contact the inn directly for current menu and meal availability.',specs:[{label:'Dining',value:'On-Site Restaurant'},{label:'Cuisine',value:'Sri Lankan & Western'},{label:'Setting',value:'Mount View Inn'},{label:'Enquiry',value:'Direct Contact'}],amenities:['Sri Lankan Meals','Western Meals','On-Site Dining','Direct Phone / WhatsApp Contact']},
+        'exp-02': {id:'exp-02',linkedBookId:'exp-02',category:'Kandy Access',index:'02',title:'Easy Access to Kandy City',subtitle:'Railway Station ? Lake ? Sacred Tooth Relic',pricingType:'person',priceLKR:0,priceUSD:0,image:'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5vIQFzqNBHp3Ib388b1jjrmAKJwQgxAADzoRK3WFYuMUkjcKUDH8Jc1pg6D4Y9M4FZ06EYm-cRxW4gppLzig-fN1jiQP4sDaKAVx6uqJbhWpEiHC6jYzJWx_bdtcwOwv91T9_Lqg=w1600-h900-k-no',caption:'Real Mount View Inn property photograph.',description:'Mount View Inn offers easy access to Kandy city, Kandy Railway Station, Kandy Lake and the Temple of the Sacred Tooth Relic.',specs:[{label:'City',value:'Kandy'},{label:'Rail',value:'Kandy Railway Station'},{label:'Lake',value:'Kandy Lake'},{label:'Temple',value:'Sacred Tooth Relic'}],amenities:['Easy Kandy City Access','Kandy Railway Station Access','Kandy Lake Access','Temple of the Sacred Tooth Relic Access']},
+        'exp-03': {id:'exp-03',linkedBookId:'exp-03',category:'Kandy Access',index:'03',title:'Royal Botanical Gardens Peradeniya',subtitle:'Easy Access from Mount View Inn',pricingType:'person',priceLKR:0,priceUSD:0,image:'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7ubnsCWKvAmE6RqK1qe6M8zERPPi17reVAvQEiS0s97bnhWGihnlkYcNj6xIY0-W6YtePGbuNGjWTblsPfisAvPcrcVcZ2XzKzkuJQxOHBRWGHZ8tCNsocDGip6UBmZpxAnkt4FA=w1600-h900-k-no',caption:'Real Mount View Inn property photograph.',description:'Royal Botanical Gardens Peradeniya is one of the nearby Kandy-area destinations easily accessible from Mount View Inn.',specs:[{label:'Destination',value:'Peradeniya'},{label:'Garden',value:'Royal Botanical Gardens'},{label:'Access',value:'Easy from Inn'},{label:'Enquiry',value:'Direct Contact'}],amenities:['Easy Access from Mount View Inn','Royal Botanical Gardens Peradeniya','Kandy Area Destination','Direct Phone / WhatsApp Contact']}
       };
-
       const SUITE_IDS = ['suite-01', 'suite-02', 'suite-03', 'suite-04'];
       const EXPERIENCE_IDS = ['exp-01', 'exp-02', 'exp-03'];
 
@@ -1342,62 +1093,58 @@
           linkedId: 'suite-01',
           span: 'md:col-span-8',
           aspect: 'aspect-[16/10]',
-          title: 'Highland Veranda Suite',
+          title: 'Comfortable Hillside Room',
           label: '01 · Suites',
-          image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=85'
+          image: 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no'
         },
         {
           id: 'gal-02',
           linkedId: 'heritage-main',
           span: 'md:col-span-4',
           aspect: 'aspect-[4/5] md:aspect-auto md:h-full',
-          title: 'Misty Highland Terrace',
-          label: '02 · Veranda',
-          image: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=85'
+          title: 'Entrance & Signboard',
+          label: '02 · Entrance',
+          image: 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4iV83D-4Wucm1mXZE3z6CJpLK1-Uw53eJi04nAGhzljPcAoxqf8lYzTRFB5Q2L087j3sy7Jjci41O3A2wXCh6zCvcZUfS8uSQ3WsRcq29dJ6zz1Ho9fBVpipLLBlcz-Ejhsrs4=w1600-h900-k-no'
         },
         {
           id: 'gal-03',
           linkedId: 'exp-02',
           span: 'md:col-span-4',
           aspect: 'aspect-[4/3]',
-          title: 'Candlelit Cultural Dinner',
-          label: '03 · Gastronomy',
-          image: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85'
+          title: 'On-Site Restaurant',
+          label: '03 · Dining',
+          image: 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7qb21eSKu56mCwG_orip1BFCnuzQSsq35_yAYFtlPlky4MBf6mraDy2yCozFkE3VVYv7nvqGRypyjhNYyJxuoaETK7qggJtyRbCqVCS8Z0q7t8uHPdNawwuDvkC4V6G-8zmJc=w1600-h900-k-no'
         },
         {
           id: 'gal-04',
           linkedId: 'suite-02',
           span: 'md:col-span-4',
           aspect: 'aspect-[4/3]',
-          title: 'Colonial Courtyard Lounge',
-          label: '04 · Courtyard',
-          image: 'https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1200&q=85'
+          title: 'Real Property Photo',
+          label: '04 · Property',
+          image: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/86/45/43/mount-view-inn.jpg?w=1000&h=800&s=1'
         },
         {
           id: 'gal-05',
           linkedId: 'suite-04',
           span: 'md:col-span-4',
           aspect: 'aspect-[4/3]',
-          title: 'Royal Penthouse Architecture',
-          label: '05 · Penthouse',
-          image: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=85'
+          title: 'Real Property Photo',
+          label: '05 · Property',
+          image: 'https://q-xx.bstatic.com/xdata/images/hotel/max500/240463716.jpg?k=33fee93c155dc4a5f55fe7b05ec184ea34a6c1bbfa8b5d0bd69f1b47ecc30f46&o='
         },
         {
           id: 'gal-06',
           linkedId: 'exp-01',
           span: 'md:col-span-12',
           aspect: 'aspect-[21/8]',
-          title: 'Ceylon Tea Veranda at Dawn',
-          label: '06 · Tea Rituals',
-          image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=85'
+          title: 'Real Property Photo',
+          label: '06 · Property',
+          image: 'https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5QmjPwOvvY9GoUHKMKhq28hvXULYAzQghGyv8kRYOUjQGXwA4un90LmYZVjLr4rdAvXcI2iWl4wkApIfn8MXWqBT6oMPcyGetjrdHvNZlehfa9S8lkaTuy4xsLAP8AX0gHZRbm=w1600-h900-k-no'
         }
       ];
 
-      const CONCIERGE_ADDONS = [
-        { id: 'addon-transfer', name: 'CMB Airport Chauffeur Transfer', priceLKR: 24000, priceUSD: 80 },
-        { id: 'addon-dinner', name: 'Candlelit Kandyan Dinner (For 2)', priceLKR: 18500, priceUSD: 62 },
-        { id: 'addon-temple', name: 'Guided Temple Tour & Offerings', priceLKR: 12000, priceUSD: 40 }
-      ];
+      const CONCIERGE_ADDONS = [];
 
       const LANDMARKS = [
         {
@@ -1406,7 +1153,7 @@
           subtitle: 'No. 163/1, William Gopallawa Mawatha',
           distance: 'Property',
           time: '0 min',
-          query: 'Mount+View+Inn,+163/1+William+Gopallawa+Mawatha,+Kandy,+Sri+Lanka',
+          query: '7.2855687,80.6283015',
           zoom: 16
         },
         {
@@ -1484,6 +1231,7 @@
          C. FORMATTING & UTILITY HELPERS
       --------------------------------------------------------- */
       function formatMoney(lkr, usd) {
+        if (lkr === 0 && usd === 0) return 'Current rate on request';
         return AppState.currency === 'LKR'
           ? 'LKR ' + Math.round(lkr).toLocaleString('en-US')
           : 'USD ' + Math.round(usd).toLocaleString('en-US');
@@ -1540,10 +1288,11 @@
                 <div class="img-frame rounded-2xl aspect-[16/10] w-full cursor-pointer group" data-open-detail="${s.id}">
                   <img
                     src="${s.image}"
-                    onerror="this.onerror=null;this.src='https://placehold.co/1200x750/ECE6DC/1C201E?text=${encodeURIComponent(s.title)}';"
+                    onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no';"
                     alt="${s.title}"
-                    class="w-full h-full object-cover"
+                    class="property-photo w-full h-full object-cover"
                     loading="lazy"
+                    referrerpolicy="no-referrer"
                   />
                   <div class="absolute top-3.5 left-3.5">
                     <span class="micro-label text-[10px] px-3 py-1 rounded-full bg-highland/90 text-limestone">${s.index}</span>
@@ -1584,9 +1333,9 @@
 
               <!-- Specs Bar -->
               <div class="mt-2 p-3.5 rounded-xl bg-sand/55 border border-sandBorder/70 grid grid-cols-3 gap-2 text-xs text-charcoal/80">
-                <div><span class="block micro-label text-[8px] text-charcoal/50">Size</span>${s.specs[0].value.split('/')[0]}</div>
-                <div><span class="block micro-label text-[8px] text-charcoal/50">Guests</span>${s.specs[1].value}</div>
-                <div><span class="block micro-label text-[8px] text-charcoal/50">View</span>${s.specs[3].value}</div>
+                <div><span class="block micro-label text-[8px] text-charcoal/50">Stay</span>${s.specs[0].value}</div>
+                <div><span class="block micro-label text-[8px] text-charcoal/50">Setting</span>${s.specs[1].value}</div>
+                <div><span class="block micro-label text-[8px] text-charcoal/50">Parking</span>${s.specs[3].value}</div>
               </div>
             </article>
           `;
@@ -1603,10 +1352,11 @@
                 <div class="img-frame rounded-2xl aspect-[4/3] w-full cursor-pointer group" data-open-detail="${exp.id}">
                   <img
                     src="${exp.image}"
-                    onerror="this.onerror=null;this.src='https://placehold.co/1000x750/ECE6DC/1C201E?text=${encodeURIComponent(exp.title)}';"
+                    onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no';"
                     alt="${exp.title}"
-                    class="w-full h-full object-cover"
+                    class="property-photo w-full h-full object-cover"
                     loading="lazy"
+                    referrerpolicy="no-referrer"
                   />
                   <div class="img-action-scrim absolute inset-x-0 bottom-0 p-3.5 flex items-center justify-between gap-2">
                     <span class="micro-label text-[9px] px-2.5 py-1 rounded-full bg-highland/80 text-limestone">${exp.specs[0].value}</span>
@@ -1640,10 +1390,11 @@
           <div class="${g.span} img-frame rounded-2xl ${g.aspect} w-full cursor-pointer group bg-botanical border border-limestone/12" data-open-detail="${g.linkedId}">
             <img
               src="${g.image}"
-              onerror="this.onerror=null;this.src='https://placehold.co/1200x800/1E352C/F6F3EE?text=${encodeURIComponent(g.title)}';"
+              onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75iRRCV6z6QwAvu9k20T1Cc5YxYMHdhkG2o_y5VVEvFrSouuErl39aCBa2tAfPoamMSLuN7Kud55E_PjOH9bZ8hsho0gDHXDBN6AZ--rD4O3FKRmtJ5e7toFhQb0_Vkzo0nO4=w1600-h900-k-no';"
               alt="${g.title}"
-              class="w-full h-full object-cover"
+              class="property-photo w-full h-full object-cover"
               loading="lazy"
+              referrerpolicy="no-referrer"
             />
             <div class="img-action-scrim absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-wrap items-end justify-between gap-3">
               <div>
@@ -1731,9 +1482,9 @@
         if (!item) return;
         AppState.activeDetailId = itemId;
 
+        document.getElementById('detailCategoryBadge').textContent = item.category;
         document.getElementById('detailImg').src = item.image;
         document.getElementById('detailImg').alt = item.title;
-        document.getElementById('detailCategoryBadge').textContent = item.category;
         document.getElementById('detailCaption').textContent = item.caption;
         document.getElementById('detailSubtitle').textContent = item.subtitle;
         document.getElementById('detailModalTitle').textContent = item.title;
@@ -1890,6 +1641,8 @@
         renderExperiences();
         populateDrawerOptions();
         updateDrawerTotals();
+        const currencyLabel = document.getElementById('resCurrencyLabel');
+        if (currencyLabel) currencyLabel.textContent = `Preferred inquiry currency: ${curr}`;
         if (AppState.activeDetailId) updateDetailEstimator();
       }
 
@@ -2025,7 +1778,7 @@
         resForm.classList.add('hidden');
         resConfirmation.classList.remove('hidden');
         refreshIcons();
-        showToast(`Booking inquiry ${bookingId} confirmed.`);
+        showToast(`Inquiry ${bookingId} prepared. Contact the inn to confirm availability.`);
       });
 
       document.getElementById('copyConfBtn').addEventListener('click', () => {
@@ -2053,7 +1806,7 @@
         e.preventDefault();
         const input = document.getElementById('footerEmailInput');
         if (!input.value.trim()) return;
-        showToast('Thank you! Our Kandy concierge will be in touch shortly.');
+        showToast('This email form is not connected. Please call or WhatsApp Mount View Inn directly.');
         input.value = '';
       });
 
